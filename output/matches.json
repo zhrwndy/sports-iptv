@@ -12,7 +12,7 @@
     "time": "10:00 PM",
     "start_timestamp_ms": 1798646400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "101/4 | SA Women won toss & fielded",
+    "description": "134/7 | SA Women won toss & fielded",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -6692,13 +6692,13 @@
     "league_priority": 25,
     "team1": "Louisville Cardinals",
     "team2": "Auburn Tigers",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798648200000,
     "timezone": "UTC",
-    "description": "",
+    "description": "8:27 - 2nd",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -6755,13 +6755,13 @@
     "league_priority": 25,
     "team1": "Auburn",
     "team2": "Louisville",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798648200000,
     "timezone": "UTC",
-    "description": "",
+    "description": "8:27 - 2nd",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -6790,38 +6790,8 @@
     ]
   },
   {
-    "id": "doms_ev_wrexham_blackburn_rovers_0d4341ad1a",
-    "category": "Football",
-    "event_name": "Championship",
-    "league_priority": 15,
-    "team1": "Wrexham",
-    "team2": "Blackburn Rovers",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Feed 1",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com:443/espn5/mono.m3u8?token=ecbcb116e10ad2eca0eb21d88a3a27ae07c76fa4-88-1798652704-1798634704",
-        "headers": {
-          "Referer": "https://streamtp99a.sbs/global1.php?stream=espn5",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_australia_new_zealand_35d402398d",
-    "category": "Other Sports",
+    "id": "doms_ev_australia_new_zealand_a095c4306c",
+    "category": "Cricket",
     "event_name": "Cricket",
     "league_priority": 25,
     "team1": "Australia",
@@ -6916,14 +6886,14 @@
     "league_priority": 25,
     "team1": "Miami Hurricanes",
     "team2": "Utah Utes",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798677000000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 7:30 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7120,10 +7090,10 @@
     ]
   },
   {
-    "id": "doms_ev_san_mart_n_regatas_corriente_160ffcadb7",
-    "category": "Other Sports",
+    "id": "doms_ev_san_mart_n_regatas_corriente_495906e399",
+    "category": "Basketball",
     "event_name": "Liga Nacional de Básquet",
-    "league_priority": 25,
+    "league_priority": 15,
     "team1": "San Martín",
     "team2": "Regatas Corrientes",
     "logo1": null,
@@ -7186,14 +7156,14 @@
     "league_priority": 15,
     "team1": "Boston Celtics",
     "team2": "Chicago Bulls",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798678800000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 8:00 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7210,50 +7180,20 @@
     ]
   },
   {
-    "id": "doms_ev_brooklyn_nets_portland_trail_5cfbbd8120",
-    "category": "Basketball",
-    "event_name": "NBA",
-    "league_priority": 15,
-    "team1": "Brooklyn Nets",
-    "team2": "Portland Trail Blazers",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "NBA League Pass 7",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=93ccad8fd8466293edead10b09f6d9aa7d78d4eb-31-1798684211-1798630211",
-        "headers": {
-          "Referer": "https://streamxhd1.com/live1.php?stream=nba7",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
     "id": "doms_ev_houston_rockets_golden_state_e2ce85e65b",
     "category": "Basketball",
     "event_name": "NBA",
     "league_priority": 15,
     "team1": "Houston Rockets",
     "team2": "Golden State Warriors",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798686000000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 10:00 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7270,162 +7210,20 @@
     ]
   },
   {
-    "id": "doms_ev_houston_rockets_los_angeles__0d271eb59e",
-    "category": "Basketball",
-    "event_name": "NBA",
-    "league_priority": 15,
-    "team1": "Houston Rockets",
-    "team2": "Los Angeles Lakers",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "NBA League Pass 9",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=efc5e28d361c1bdbe274666eff699a1d2667b179-48-1798684213-1798630213",
-        "headers": {
-          "Referer": "https://streamxhd1.com/live1.php?stream=nba9",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      },
-      {
-        "title": "TNT Sports AR",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/tntsports/index.m3u8?token=34987906fb6f0ec963e66dcb3ad6bc13863e762f-a9-1798684212-1798630212",
-        "headers": {
-          "Referer": "https://streamxhd1.com/live1.php?stream=tntsports",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_los_angeles_clippers_indiana_1d88481812",
-    "category": "Basketball",
-    "event_name": "NBA",
-    "league_priority": 15,
-    "team1": "Los Angeles Clippers",
-    "team2": "Indiana Pacers",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "NBA League Pass 3",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=050d3f772b111babbe710263faacbf37bfd91ccf-6b-1798684207-1798630207",
-        "headers": {
-          "Referer": "https://streamxhd1.com/live1.php?stream=nba3",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_miami_heat_dallas_mavericks_79f5ffce4b",
-    "category": "Basketball",
-    "event_name": "NBA",
-    "league_priority": 15,
-    "team1": "Miami Heat",
-    "team2": "Dallas Mavericks",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "NBA League Pass 4",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=090f9c17b15a5026141cd46c513a180e4db47a6b-12-1798684208-1798630208",
-        "headers": {
-          "Referer": "https://streamxhd1.com/live1.php?stream=nba4",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      },
-      {
-        "title": "TNT Sports AR",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/tntsports/index.m3u8?token=4e78bdcddc52a503b2f7ad6c62f7c46f19cc426c-49-1798684207-1798630207",
-        "headers": {
-          "Referer": "https://streamxhd1.com/live1.php?stream=tntsports",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_milwaukee_bucks_oklahoma_cit_9ddbba0045",
-    "category": "Basketball",
-    "event_name": "NBA",
-    "league_priority": 15,
-    "team1": "Milwaukee Bucks",
-    "team2": "Oklahoma City Thunder",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "NBA League Pass 6",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=0816bc56ab53e69fc6923e6e2400acb53fc36f24-08-1798684210-1798630210",
-        "headers": {
-          "Referer": "https://streamxhd1.com/live1.php?stream=nba6",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
     "id": "doms_ev_new_orleans_pelicans_detroit_7b21a53c3f",
     "category": "Basketball",
     "event_name": "NBA",
     "league_priority": 15,
     "team1": "New Orleans Pelicans",
     "team2": "Detroit Pistons",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798675200000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 7:00 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7448,14 +7246,14 @@
     "league_priority": 15,
     "team1": "New York Knicks",
     "team2": "Utah Jazz",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798682400000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 9:00 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7472,50 +7270,20 @@
     ]
   },
   {
-    "id": "doms_ev_orlando_magic_charlotte_horn_230bf1b73d",
-    "category": "Basketball",
-    "event_name": "NBA",
-    "league_priority": 15,
-    "team1": "Orlando Magic",
-    "team2": "Charlotte Hornets",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "NBA League Pass 2",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=8a51cad246d1440dc86dd7cddb7fe0c9c2170ee2-c1-1798684206-1798630206",
-        "headers": {
-          "Referer": "https://streamxhd1.com/live1.php?stream=nba2",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
     "id": "doms_ev_philadelphia_76ers_phoenix_s_56dff47b75",
     "category": "Basketball",
     "event_name": "NBA",
     "league_priority": 15,
     "team1": "Philadelphia 76ers",
     "team2": "Phoenix Suns",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798682400000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 9:00 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7532,80 +7300,20 @@
     ]
   },
   {
-    "id": "doms_ev_philadelphia_76ers_sacrament_63fea7b765",
-    "category": "Basketball",
-    "event_name": "NBA",
-    "league_priority": 15,
-    "team1": "Philadelphia 76ers",
-    "team2": "Sacramento Kings",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "NBA League Pass 8",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=40b72661cc84ec592f5eb7b4967f7349667f401a-2e-1798684211-1798630211",
-        "headers": {
-          "Referer": "https://streamxhd1.com/live1.php?stream=nba8",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_san_antonio_spurs_memphis_gr_60fe52083c",
-    "category": "Basketball",
-    "event_name": "NBA",
-    "league_priority": 15,
-    "team1": "San Antonio Spurs",
-    "team2": "Memphis Grizzlies",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "NBA League Pass 5",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=81d158c7ee6a6e4e7e8479a09ccc597afcea6ea8-60-1798684209-1798630209",
-        "headers": {
-          "Referer": "https://streamxhd1.com/live1.php?stream=nba5",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
     "id": "doms_ev_washington_wizards_toronto_r_9f213fa9ac",
     "category": "Basketball",
     "event_name": "NBA",
     "league_priority": 15,
     "team1": "Washington Wizards",
     "team2": "Toronto Raptors",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798677000000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 7:30 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7628,14 +7336,14 @@
     "league_priority": 25,
     "team1": "Ravens",
     "team2": "Bengals",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798766100000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/31 - 8:15 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7658,14 +7366,14 @@
     "league_priority": 25,
     "team1": "Capitals",
     "team2": "Islanders",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798664400000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 4:00 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7688,14 +7396,14 @@
     "league_priority": 25,
     "team1": "Kraken",
     "team2": "Canucks",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798684200000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 9:30 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7718,14 +7426,14 @@
     "league_priority": 25,
     "team1": "Maple Leafs",
     "team2": "Kings",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798686000000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 10:00 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7748,14 +7456,14 @@
     "league_priority": 25,
     "team1": "Oilers",
     "team2": "Bruins",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798677000000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 7:30 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7778,14 +7486,14 @@
     "league_priority": 25,
     "team1": "Sabres",
     "team2": "Panthers",
-    "logo1": null,
-    "logo2": null,
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798675200000,
     "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "description": "12/30 - 7:00 PM EST",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
@@ -7795,107 +7503,6 @@
         "url": "https://webcast-origin.b-cdn.net/bcdn_token=qaZTosccjjXit2QFVvLkA-rREvDqapqEpAzRUlcXiJY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEJI3erZTUQr_clOo-4iLLi%2F&expires=1798650126/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEJI3erZTUQr_clOo-4iLLi/170.m3u8",
         "headers": {
           "Referer": "https://slapstreams.com",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_everton_manchester_city_ec6f87b7fa",
-    "category": "Football",
-    "event_name": "Premier League",
-    "league_priority": 15,
-    "team1": "Everton",
-    "team2": "Manchester City",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Feed 1",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com:443/espn/mono.m3u8?token=7476a3119879b0152e7349a5ecb0f2a8be00631d-d9-1798652705-1798634705",
-        "headers": {
-          "Referer": "https://streamtp99a.sbs/global1.php?stream=espn",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_hull_city_leeds_united_ef153ac70f",
-    "category": "Football",
-    "event_name": "Premier League",
-    "league_priority": 15,
-    "team1": "Hull City",
-    "team2": "Leeds United",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Feed 1",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com:443/disney2/mono.m3u8?token=5305495d5e03fd6b9971e322203d68b24db94e27-5-1798652704-1798634704",
-        "headers": {
-          "Referer": "https://streamtp99a.sbs/global1.php?stream=disney2",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_tottenham_hotspur_brighton_h_808591e082",
-    "category": "Football",
-    "event_name": "Premier League",
-    "league_priority": 15,
-    "team1": "Tottenham Hotspur",
-    "team2": "Brighton & Hove Albion",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Feed 1",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://93.domhsd.com:443/foxone2/mono.m3u8?token=eceb63ddd8f6405c3b0635a260154261e50c827d-f9-1798652704-1798634704",
-        "headers": {
-          "Referer": "https://streamtp99a.sbs/global1.php?stream=foxone2",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      },
-      {
-        "title": "Feed 2",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com:443/espn2/mono.m3u8?token=5db48f49590ef594650844e803f5a06d38244a61-e9-1798652704-1798634704",
-        "headers": {
-          "Referer": "https://streamtp99a.sbs/global1.php?stream=espn2",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         "_source": "doms9"
