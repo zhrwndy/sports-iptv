@@ -1,54 +1,5 @@
 [
   {
-    "id": "crick_1545514_20261230",
-    "category": "Cricket",
-    "event_name": "Big Bash League",
-    "league_priority": 14,
-    "team1": "Perth Scorchers",
-    "team2": "Sydney Thunder",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509670.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509674.png",
-    "date": "2026-12-30",
-    "time": "02:15 PM",
-    "start_timestamp_ms": 1798618500000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "86/2 | Thunder won toss & batted",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "FOX Cricket 501 HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://ee0c5e74.akadatel.com/iptv/QRDWGTBMDHSDGK/19146/index.m3u8"
-      },
-      {
-        "title": "Fox Cricket HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://gma2.blab.email/fs2.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1548870_20261230",
     "category": "Cricket",
     "event_name": "India Women tour of South Africa 2026/27",
@@ -61,8 +12,8 @@
     "time": "10:00 PM",
     "start_timestamp_ms": 1798646400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Senwes Park, Potchefstroom",
-    "meta_keywords": "UPCOMING",
+    "description": "58/4 | SA Women won toss & fielded",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
@@ -117,6 +68,39 @@
     ],
     "stream_ads": [
       {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=db41d136bbaa162c95aa44623e5898e3cd6d74fd-e8-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=disney1",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/max1/mono.m3u8?token=7228ad9fa17dfafe1d954ebf7dae71506532f1e3-bd-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=max1",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Disney +",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/disney5/index.m3u8?token=41ee9b45cf1fa50354a1924f0934ff83d09f0814-6d-1798684227-1798630227",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=disney5",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
         "title": "Star Sports Select 1 HD",
         "quality": "HD",
         "type": "m3u8",
@@ -167,6 +151,61 @@
       "Peacock"
     ],
     "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/disney2/mono.m3u8?token=87272efb2750a0b0e4a9e7a0fe5ac3acc66a9693-6b-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=disney2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=400e0ae524c7137784feaf095668506176df16c1-a7-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=foxone1",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 3",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/espn4/mono.m3u8?token=7cf872bc5a1fc0ecbcb09d0cb9ffd472c5596d03-45-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=espn4",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Disney +",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=5dcb41421c39dbad70793c0574a0528231b027fd-5a-1798684225-1798630225",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=disney4",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "ESPN 4",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/espn4/index.m3u8?token=4b7b385be09fe699aaec3e63e4ccd1459f02284e-1e-1798684226-1798630226",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=espn4",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
       {
         "title": "Star Sports Select 1 HD",
         "quality": "HD",
@@ -219,6 +258,61 @@
     ],
     "stream_ads": [
       {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/disney3/mono.m3u8?token=0819268720ebdf43f1f0b430aef04becbceb2f99-78-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=disney3",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/foxone2/mono.m3u8?token=b5d2d85628668e81cb01133c3f3d20b58908271d-30-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=foxone2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 3",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/espn3/mono.m3u8?token=b5de82c7a19ed1dec0d06e930fa220d8e9154515-4b-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=espn3",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Disney +",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=b19f2101f212965d26e6b287c16cd13df6e85756-1b-1798684223-1798630223",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=disney2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "ESPN 3",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=509402c4c2fde7cdd57d24635bfe149c08dd9366-44-1798684224-1798630224",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=espn3",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
         "title": "Star Sports Select 1 HD",
         "quality": "HD",
         "type": "m3u8",
@@ -270,6 +364,39 @@
     ],
     "stream_ads": [
       {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/disney4/mono.m3u8?token=57401b85e8ac862f01b2cb600d8847f0d9653d1d-c4-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=disney4",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/max2/mono.m3u8?token=4e73ce04a3358a852bdb2231a7519a9dfb804226-2c-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=max2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Disney +",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=e019d292862fbfbd8156e2864dd0a5e62d60144e-25-1798684224-1798630224",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=disney3",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
         "title": "Star Sports Select 1 HD",
         "quality": "HD",
         "type": "m3u8",
@@ -320,6 +447,105 @@
       "Peacock"
     ],
     "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/disney5/mono.m3u8?token=1a2a06a7494b24843e49cfb81f1727d7ad1fb2e5-8a-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=disney5",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/max3/mono.m3u8?token=cc7635fa9bd8fbaadc9ea6916870b34d0bbde089-90-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=max3",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 3",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=fe660880d1a0fccc7f957ceb4821ac71da81002b-e-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=espn2ar",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 4",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/espn2/mono.m3u8?token=4a7b32606ea3630d91ed8bf98de4a833d98cdf58-41-1798652705-1798634705",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=espn2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Disney +",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=6eca30eb377cc91b40d1b5f3eef4380db91a099b-41-1798684221-1798630221",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=disney1",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "ESPN 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=e39dd3a12b11c1e8785c74856bbc793f36459c1a-ae-1798684221-1798630221",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=espn2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "ESPN 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://9.ftlly.com:443/espn2/mono.m3u8?token=09746221d3d2a6b661baf0fcd6c591321423ad06-5f-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://tvf90.com/1.php?stream=espn2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "ESPN 2 AR",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=74ef92ca9672c82d3ead6e0dd939211d47da9a30-82-1798684222-1798630222",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=espn2ar",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "ESPN 2 | OP2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://7.ftlly.com:443/espn2/mono.m3u8?token=56c9b238f248a40cf3336b86e2e08a16d4c87faa-1d-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://tvf90.com/2.php?stream=espn2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
       {
         "title": "Star Sports Select 1 HD",
         "quality": "HD",
@@ -373,6 +599,72 @@
     ],
     "stream_ads": [
       {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/disney6/mono.m3u8?token=8cee2ae756223f7974282ec8a1ad8267305c61c8-1b-1798652705-1798634705",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=disney6",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://99.envivos85x.beer:443/foxone3/mono.m3u8?token=68536677127c804592971ede062bf44b33f6dba6-c7-1798652705-1798634705",
+        "headers": {
+          "Referer": "https://stream85x.sbs/global1.php?channel=foxone3",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Disney +",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/disney6/index.m3u8?token=2cc76464f0aad5dfae636bc9917bbe4a950b9344-c4-1798684227-1798630227",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=disney6",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "ESPN",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/espn/index.m3u8?token=a4c3aaa5c98b5b20addccd1fc013a8f2881b73ea-c1-1798684228-1798630228",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=espn",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "ESPN AR",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/espnar/index.m3u8?token=688059a24d38fe298a49d7906300ff1bfd8bcc6e-3e-1798684229-1798630229",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=espnar",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Universo",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/universo/index.m3u8?token=1b1c33ce0a6923b352756ac72afd0646e3d31ae5-d3-1798684230-1798630230",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=universo",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
         "title": "Star Sports Select 1 HD",
         "quality": "HD",
         "type": "m3u8",
@@ -423,6 +715,17 @@
       "Peacock"
     ],
     "stream_ads": [
+      {
+        "title": "Disney +",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/disney7/index.m3u8?token=fb0cd748fe86346073667152aa04bd7dcf4fb091-0f-1798684230-1798630230",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=disney7",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
       {
         "title": "Star Sports Select 1 HD",
         "quality": "HD",
@@ -479,16 +782,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -516,16 +813,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -553,16 +844,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -590,16 +875,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -627,16 +906,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -664,16 +937,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -917,10 +1184,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -968,10 +1235,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1019,10 +1286,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1068,10 +1335,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1119,10 +1386,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1168,10 +1435,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1217,10 +1484,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1266,10 +1533,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1315,10 +1582,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1364,10 +1631,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1415,10 +1682,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1464,10 +1731,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1501,10 +1768,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1538,10 +1805,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1575,10 +1842,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1612,10 +1879,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1649,10 +1916,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1686,10 +1953,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1723,10 +1990,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1760,10 +2027,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -1797,10 +2064,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -2490,10 +2757,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -2527,10 +2794,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -2564,10 +2831,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -2595,16 +2862,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2632,16 +2893,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2669,16 +2924,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2706,16 +2955,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -2807,16 +3050,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -2859,16 +3102,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -2910,16 +3153,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -3171,10 +3414,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -3447,16 +3690,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3484,65 +3721,10 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1529241_20270103",
-    "category": "Cricket",
-    "event_name": "Zimbabwe tour of India 2026/27",
-    "league_priority": 11,
-    "team1": "India",
-    "team2": "Zimbabwe",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/9.png",
-    "date": "2027-01-03",
-    "time": "02:30 PM",
-    "start_timestamp_ms": 1798965000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Eden Gardens, Kolkata",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
-      },
-      {
-        "title": "DD Sports HD",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       }
     ]
   },
@@ -3592,6 +3774,55 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.102.27.172:6464/Channel-1/tracks-v1a1/mono.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1529241_20270103",
+    "category": "Cricket",
+    "event_name": "Zimbabwe tour of India 2026/27",
+    "league_priority": 11,
+    "team1": "India",
+    "team2": "Zimbabwe",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/9.png",
+    "date": "2027-01-03",
+    "time": "02:30 PM",
+    "start_timestamp_ms": 1798965000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Eden Gardens, Kolkata",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
+        "title": "155.Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.205.133.21/hls/chss1.m3u8"
+      },
+      {
+        "title": "DD Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+      },
+      {
+        "title": "DD Sports HD",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -3683,16 +3914,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -3735,16 +3966,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -3787,16 +4018,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -3838,16 +4069,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -3890,16 +4121,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -4204,10 +4435,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -4247,10 +4478,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -4296,10 +4527,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -4345,10 +4576,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -4402,10 +4633,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -4453,10 +4684,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -4496,10 +4727,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -4842,16 +5073,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -4950,10 +5181,10 @@
         "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 France",
+        "title": "beIN Sports 2",
         "quality": "Live",
         "type": "ts",
-        "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652311.ts"
       }
     ]
   },
@@ -5192,16 +5423,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -5602,55 +5833,6 @@
     ]
   },
   {
-    "id": "crick_1529242_20270106",
-    "category": "Cricket",
-    "event_name": "Zimbabwe tour of India 2026/27",
-    "league_priority": 11,
-    "team1": "India",
-    "team2": "Zimbabwe",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/9.png",
-    "date": "2027-01-06",
-    "time": "02:30 PM",
-    "start_timestamp_ms": 1799224200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
-      },
-      {
-        "title": "DD Sports HD",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1525673_20270106",
     "category": "Cricket",
     "event_name": "England tour of South Africa 2026/27",
@@ -5696,6 +5878,55 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.102.27.172:6464/Channel-1/tracks-v1a1/mono.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1529242_20270106",
+    "category": "Cricket",
+    "event_name": "Zimbabwe tour of India 2026/27",
+    "league_priority": 11,
+    "team1": "India",
+    "team2": "Zimbabwe",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/9.png",
+    "date": "2027-01-06",
+    "time": "02:30 PM",
+    "start_timestamp_ms": 1799224200000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
+        "title": "155.Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.205.133.21/hls/chss1.m3u8"
+      },
+      {
+        "title": "DD Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+      },
+      {
+        "title": "DD Sports HD",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -5786,16 +6017,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -5837,16 +6068,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -5888,16 +6119,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -6390,16 +6621,16 @@
         "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
       },
       {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+        "title": "HK NOW PREMIER SPORTS 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "ts",
+        "url": "http://xown.site/token/stream.php?id=1488129&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
       },
       {
-        "title": "Premier Sports",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+        "url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
       }
     ]
   },
@@ -6451,6 +6682,1122 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_louisville_cardinals_auburn__4bf17aafd8",
+    "category": "Other Sports",
+    "event_name": "American Football",
+    "league_priority": 25,
+    "team1": "Louisville Cardinals",
+    "team2": "Auburn Tigers",
+    "logo1": "https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-4594c5795994f0123d6f.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-ac9a3808774925800bd8.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 3",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-dff560c76860e34542cf.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://edge3.candyshop.st/live3/tv401874427/index.m3u8?st=Ts1rfe6tvjpoz87dtK_KvQ&e=1798657205",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401874427",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_herc_lio_luz_juventude_d16acb625b",
+    "category": "Football",
+    "event_name": "CLUB FRIENDLY",
+    "league_priority": 15,
+    "team1": "Hercílio Luz",
+    "team2": "Juventude",
+    "logo1": "https://files.catbox.moe/r05ma0.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://candyshop.st/live3/tv401953992/index.m3u8?st=gVW8g_Efa56EHhO-wLyYSA&e=1798650005",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401953992",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_wrexham_blackburn_rovers_0d4341ad1a",
+    "category": "Football",
+    "event_name": "Championship",
+    "league_priority": 15,
+    "team1": "Wrexham",
+    "team2": "Blackburn Rovers",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com:443/espn5/mono.m3u8?token=ecbcb116e10ad2eca0eb21d88a3a27ae07c76fa4-88-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://streamtp99a.sbs/global1.php?stream=espn5",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_darts_pdc_world_championship_e35c1dbbe9",
+    "category": "Other Sports",
+    "event_name": "Darts",
+    "league_priority": 25,
+    "team1": "Darts PDC World Championship",
+    "team2": "",
+    "logo1": "https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.47/hls/F7777.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_anadolu_efes_barcelona_04d97c00e9",
+    "category": "Basketball",
+    "event_name": "Euroliga",
+    "league_priority": 15,
+    "team1": "Anadolu Efes",
+    "team2": "Barcelona",
+    "logo1": "https://files.catbox.moe/jd3pxq.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "DSports Plus",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=083eda05ab5b5d924f2f45877299d5bf40ae4680-0e-1798684218-1798630218",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=dsportsplus",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_paris_basketball_estrella_ro_615acca36d",
+    "category": "Basketball",
+    "event_name": "Euroliga",
+    "league_priority": 15,
+    "team1": "Paris Basketball",
+    "team2": "Estrella Roja",
+    "logo1": "https://files.catbox.moe/jd3pxq.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "DSports Plus",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=d3c98c12821b6ed966c74ac37bd1383f19a4a52c-ec-1798684219-1798630219",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=dsportsplus",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_miami_hurricanes_utah_utes_6ec5575678",
+    "category": "Other Sports",
+    "event_name": "Fiesta Bowl",
+    "league_priority": 25,
+    "team1": "Miami Hurricanes",
+    "team2": "Utah Utes",
+    "logo1": "https://files.catbox.moe/jd3pxq.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "ESPN 4",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/espn4/index.m3u8?token=d8c7a41680a8cbe4afa52b99d4128388014d387c-cc-1798684231-1798630231",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=espn4",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_frolunda_ilves_49e1338295",
+    "category": "Other Sports",
+    "event_name": "Hockey Spengler Cup",
+    "league_priority": 25,
+    "team1": "Frolunda",
+    "team2": "Ilves",
+    "logo1": "https://files.catbox.moe/jd3pxq.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.41/hls/6III.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_al_minaa_al_shorta_48e0761c4b",
+    "category": "Football",
+    "event_name": "Iraq Stars League",
+    "league_priority": 15,
+    "team1": "Al Minaa",
+    "team2": "Al Shorta",
+    "logo1": "https://files.catbox.moe/jd3pxq.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.41/hls/JV444A.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_al_naft_al_zawraa_0d57ee3809",
+    "category": "Football",
+    "event_name": "Iraq Stars League",
+    "league_priority": 15,
+    "team1": "Al Naft",
+    "team2": "Al Zawraa",
+    "logo1": "https://files.catbox.moe/jd3pxq.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.41/hls/JV444AA.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_al_buqaa_shabab_al_ordon_9f22c17d94",
+    "category": "Football",
+    "event_name": "Jordan Premier League",
+    "league_priority": 15,
+    "team1": "Al Buqaa",
+    "team2": "Shabab Al Ordon",
+    "logo1": "https://files.catbox.moe/jd3pxq.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.41/hls/JV444.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_san_mart_n_regatas_corriente_160ffcadb7",
+    "category": "Other Sports",
+    "event_name": "Liga Nacional de Básquet",
+    "league_priority": 25,
+    "team1": "San Martín",
+    "team2": "Regatas Corrientes",
+    "logo1": "https://files.catbox.moe/jd3pxq.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "TyC Sports",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/tycsports/index.m3u8?token=ccf162bf7ef73ebd3eb71e6fd2afe1845b96057a-26-1798684220-1798630220",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=tycsports",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_widad_temara_raja_casablanca_bc80806551",
+    "category": "Football",
+    "event_name": "Morocco Botola Pro",
+    "league_priority": 15,
+    "team1": "Widad Temara",
+    "team2": "Raja Casablanca",
+    "logo1": "https://assets.footylogos.com/previews/botola-pro-1/botola-pro-1-logo-footylogos-320.webp",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.41/hls/6IIIA.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_boston_celtics_chicago_bulls_88cda81c1f",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "Boston Celtics",
+    "team2": "Chicago Bulls",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 3",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=44f57f9a6c3d950f80fa4af3c5c9f8f0c8478d14-5f-1798684215-1798630215",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba3",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_brooklyn_nets_portland_trail_5cfbbd8120",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "Brooklyn Nets",
+    "team2": "Portland Trail Blazers",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 7",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=93ccad8fd8466293edead10b09f6d9aa7d78d4eb-31-1798684211-1798630211",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba7",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_houston_rockets_golden_state_e2ce85e65b",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "Houston Rockets",
+    "team2": "Golden State Warriors",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 6",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=4c008ded64e6f0679e892bd86c48bc839222b264-a5-1798684218-1798630218",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba6",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_houston_rockets_los_angeles__0d271eb59e",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "Houston Rockets",
+    "team2": "Los Angeles Lakers",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 9",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=efc5e28d361c1bdbe274666eff699a1d2667b179-48-1798684213-1798630213",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba9",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "TNT Sports AR",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/tntsports/index.m3u8?token=34987906fb6f0ec963e66dcb3ad6bc13863e762f-a9-1798684212-1798630212",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=tntsports",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_los_angeles_clippers_indiana_1d88481812",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "Los Angeles Clippers",
+    "team2": "Indiana Pacers",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 3",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=050d3f772b111babbe710263faacbf37bfd91ccf-6b-1798684207-1798630207",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba3",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_miami_heat_dallas_mavericks_79f5ffce4b",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "Miami Heat",
+    "team2": "Dallas Mavericks",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 4",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=090f9c17b15a5026141cd46c513a180e4db47a6b-12-1798684208-1798630208",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba4",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "TNT Sports AR",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/tntsports/index.m3u8?token=4e78bdcddc52a503b2f7ad6c62f7c46f19cc426c-49-1798684207-1798630207",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=tntsports",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_milwaukee_bucks_oklahoma_cit_9ddbba0045",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "Milwaukee Bucks",
+    "team2": "Oklahoma City Thunder",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 6",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=0816bc56ab53e69fc6923e6e2400acb53fc36f24-08-1798684210-1798630210",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba6",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_new_orleans_pelicans_detroit_7b21a53c3f",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "New Orleans Pelicans",
+    "team2": "Detroit Pistons",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=6b6cc6d54e27296eac47fb2749220754866f3d71-fd-1798684214-1798630214",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba1",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_new_york_knicks_utah_jazz_98c1dd2b2b",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "New York Knicks",
+    "team2": "Utah Jazz",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 5",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=380c33e5e714093e392d1b0d9273815c500a8dd5-c3-1798684217-1798630217",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba5",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_orlando_magic_charlotte_horn_230bf1b73d",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "Orlando Magic",
+    "team2": "Charlotte Hornets",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=8a51cad246d1440dc86dd7cddb7fe0c9c2170ee2-c1-1798684206-1798630206",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_philadelphia_76ers_phoenix_s_56dff47b75",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "Philadelphia 76ers",
+    "team2": "Phoenix Suns",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 4",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=fb3f32eef9dd5ef22239944450875043b5a06f9c-a4-1798684216-1798630216",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba4",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_philadelphia_76ers_sacrament_63fea7b765",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "Philadelphia 76ers",
+    "team2": "Sacramento Kings",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 8",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=40b72661cc84ec592f5eb7b4967f7349667f401a-2e-1798684211-1798630211",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba8",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_san_antonio_spurs_memphis_gr_60fe52083c",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "San Antonio Spurs",
+    "team2": "Memphis Grizzlies",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 5",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=81d158c7ee6a6e4e7e8479a09ccc597afcea6ea8-60-1798684209-1798630209",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba5",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_washington_wizards_toronto_r_9f213fa9ac",
+    "category": "Basketball",
+    "event_name": "NBA",
+    "league_priority": 15,
+    "team1": "Washington Wizards",
+    "team2": "Toronto Raptors",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "NBA League Pass 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=e5f92d9d7b9c1d6f6df812ae4c993a6fa879db50-79-1798684214-1798630214",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_auburn_louisville_deb97a8da7",
+    "category": "Other Sports",
+    "event_name": "NCAA American Football",
+    "league_priority": 25,
+    "team1": "Auburn",
+    "team2": "Louisville",
+    "logo1": "https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.41/hls/6IIIAAQ.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_everton_manchester_city_ec6f87b7fa",
+    "category": "Football",
+    "event_name": "Premier League",
+    "league_priority": 15,
+    "team1": "Everton",
+    "team2": "Manchester City",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com:443/espn/mono.m3u8?token=7476a3119879b0152e7349a5ecb0f2a8be00631d-d9-1798652705-1798634705",
+        "headers": {
+          "Referer": "https://streamtp99a.sbs/global1.php?stream=espn",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_hull_city_leeds_united_ef153ac70f",
+    "category": "Football",
+    "event_name": "Premier League",
+    "league_priority": 15,
+    "team1": "Hull City",
+    "team2": "Leeds United",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com:443/disney2/mono.m3u8?token=5305495d5e03fd6b9971e322203d68b24db94e27-5-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://streamtp99a.sbs/global1.php?stream=disney2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_tottenham_hotspur_brighton_h_808591e082",
+    "category": "Football",
+    "event_name": "Premier League",
+    "league_priority": 15,
+    "team1": "Tottenham Hotspur",
+    "team2": "Brighton & Hove Albion",
+    "logo1": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://93.domhsd.com:443/foxone2/mono.m3u8?token=eceb63ddd8f6405c3b0635a260154261e50c827d-f9-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://streamtp99a.sbs/global1.php?stream=foxone2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com:443/espn2/mono.m3u8?token=5db48f49590ef594650844e803f5a06d38244a61-e9-1798652704-1798634704",
+        "headers": {
+          "Referer": "https://streamtp99a.sbs/global1.php?stream=espn2",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_al_adalah_al_zulfi_e9ab847472",
+    "category": "Football",
+    "event_name": "Saudi Division 1",
+    "league_priority": 15,
+    "team1": "Al Adalah",
+    "team2": "Al Zulfi",
+    "logo1": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Saudi_First_Division_League_Logo.svg/330px-Saudi_First_Division_League_Logo.svg.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.41/hls/JJ777AAAA.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_fountain_gate_geita_gold_5d5b8e42a8",
+    "category": "Football",
+    "event_name": "Tanzania Ligi Kuu Bara",
+    "league_priority": 15,
+    "team1": "Fountain Gate",
+    "team2": "Geita Gold",
+    "logo1": "https://www.ligikuu.co.tz/wp-content/uploads/2020/12/Untitled-2.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.55/hls/JJ777AAA.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_tennis_atp_the_six_kings_sla_6e0dd574c9",
+    "category": "Other Sports",
+    "event_name": "Tennis ATP",
+    "league_priority": 25,
+    "team1": "Tennis ATP The Six Kings Slam",
+    "team2": "",
+    "logo1": "https://files.catbox.moe/q8ljra.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.41/hls/6IIIAA.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_al_jazira_bani_yas_3611c55253",
+    "category": "Other Sports",
+    "event_name": "UAE League",
+    "league_priority": 25,
+    "team1": "Al Jazira",
+    "team2": "Bani Yas",
+    "logo1": "https://files.catbox.moe/jd3pxq.png",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.41/hls/JJ777AA.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
       }
     ]
   }
