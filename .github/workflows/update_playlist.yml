@@ -2,8 +2,9 @@ name: Auto Update Sports M3U & Matches JSON API
 
 on:
   schedule:
-    # Runs hourly to refresh live match scores/fixtures; full stream health check runs every ~6 hours
-    - cron: "0 * * * *"
+    # Runs every 30 min to keep live scores and doms9 signed URLs fresh;
+    # full M3U stream health check still runs every ~6 hours.
+    - cron: "*/30 * * * *"
   workflow_dispatch: # Allows manual 1-click run from GitHub Actions tab
   push:
     branches:
@@ -13,6 +14,7 @@ on:
       - "config.json"
       - "generator.py"
       - "matches_generator.py"
+      - "merge_doms9.py"
 
 permissions:
   contents: write
@@ -56,6 +58,7 @@ jobs:
             echo "Streams verified < 5.5h ago; refreshing live match schedules & scores..."
           fi
           python matches_generator.py
+          python merge_doms9.py
 
       - name: Commit and Push Updated Playlists & JSON API
         run: |
