@@ -135,6 +135,22 @@ class GroupedEvent:
     streams: List[dict] = field(default_factory=list)
 
 
+PLACEHOLDER_LOGO_HOSTS = ("files.catbox.moe", "static.vecteezy.com", "1000logos.net")
+LEAGUE_LOGO_HINTS = ("/leaguelogos/", "/teamlogos/leagues/")
+
+
+def is_usable_event_logo(url: Optional[str]) -> bool:
+    if not url or not is_valid_http_url(url):
+        return False
+    lower = url.lower()
+    host = (urllib.parse.urlparse(lower).netloc or "").split(":", 1)[0]
+    if any(host == p or host.endswith("." + p) for p in PLACEHOLDER_LOGO_HOSTS):
+        return False
+    if any(hint in lower for hint in LEAGUE_LOGO_HINTS):
+        return False
+    return True
+
+
 def _ssl_context() -> ssl.SSLContext:
     return ssl.create_default_context()
 
@@ -501,7 +517,9 @@ def merge_events_into_matches(
                     "league_priority": 15 if ev.category in ("Football", "Basketball") else 25,
                     "team1": ev.team1,
                     "team2": ev.team2,
-                    "logo1": ev.logo_url,
+                    # doms9 attaches league/placeholder images rather than team crests;
+                    # leave logo1/logo2 null for two-team matchups so clients fetch real crests.
+                    "logo1": None if ev.team2 else (ev.logo_url if is_usable_event_logo(ev.logo_url) else None),
                     "logo2": None,
                     "date": None,
                     "time": None,
