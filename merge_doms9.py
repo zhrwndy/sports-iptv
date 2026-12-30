@@ -14,6 +14,8 @@ Design goals:
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
+import datetime
 import hashlib
 import json
 import os
@@ -301,8 +303,12 @@ def parse_m3u(content: str) -> List[M3uEntry]:
 
 def classify_event_category(tvg_id: Optional[str], league: str, raw_title: str) -> str:
     tid = (tvg_id or "").lower()
-    league_lower = (league or "").lower()
-    haystack = f"{league} {raw_title}".lower()
+    league_norm = unicodedata.normalize("NFKD", league or "")
+    league_lower = "".join(ch for ch in league_norm if not unicodedata.combining(ch)).lower()
+    haystack_norm = unicodedata.normalize("NFKD", f"{league} {raw_title}")
+    haystack = "".join(ch for ch in haystack_norm if not unicodedata.combining(ch)).lower()
+    if "cricket" in league_lower or "cricket" in tid:
+        return "Cricket"
     if any(hint in league_lower for hint in BASKETBALL_LEAGUE_HINTS) or "basketball" in tid or "nba" in tid:
         return "Basketball"
     if any(hint in league_lower for hint in OTHER_SPORTS_HINTS) or any(hint in haystack for hint in ("american football", "fiesta bowl", "darts pdc")):
@@ -463,10 +469,164 @@ def _strip_internal_fields(streams: Sequence[dict]) -> List[dict]:
     return out
 
 
+ESPN_SCOREBOARD_SLUGS: Tuple[Tuple[str, str], ...] = (
+    ("Football", "soccer/eng.1"),
+    ("Football", "soccer/eng.2"),
+    ("Football", "soccer/esp.1"),
+    ("Football", "soccer/ita.1"),
+    ("Football", "soccer/ger.1"),
+    ("Football", "soccer/fra.1"),
+    ("Football", "soccer/uefa.champions"),
+    ("Football", "soccer/uefa.europa"),
+    ("Football", "soccer/usa.1"),
+    ("Football", "soccer/ksa.1"),
+    ("Basketball", "basketball/nba"),
+    ("Basketball", "basketball/wnba"),
+    ("Other Sports", "football/nfl"),
+    ("Other Sports", "football/college-football"),
+    ("Other Sports", "hockey/nhl"),
+    ("Other Sports", "baseball/mlb"),
+)
+
+
+@dataclass
+class EspnGameInfo:
+    state: str  # "pre", "in", or "post"
+    start_timestamp_ms: Optional[int]
+    team_logos: Dict[str, str] = field(default_factory=dict)
+    detail: str = ""
+
+
+def _parse_iso_to_ms(raw_iso: Optional[str]) -> Optional[int]:
+    if not raw_iso:
+        return None
+    try:
+        iso = raw_iso.replace("Z", "+00:00")
+        dt = datetime.datetime.fromisoformat(iso)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=datetime.timezone.utc)
+        return int(dt.timestamp() * 1000)
+    except ValueError:
+        return None
+
+
+def _team_name_variants(team_obj: dict) -> List[str]:
+    candidates = [
+        team_obj.get("displayName") or "",
+        team_obj.get("shortDisplayName") or "",
+        team_obj.get("name") or "",
+        f"{team_obj.get('location') or ''} {team_obj.get('name') or ''}".strip(),
+    ]
+    out: List[str] = []
+    seen = set()
+    for raw in candidates:
+        norm = normalize_team(raw)
+        if norm and norm not in seen:
+            seen.add(norm)
+            out.append(norm)
+        if norm.startswith("la "):
+            expanded = "los angeles " + norm[3:]
+            if expanded not in seen:
+                seen.add(expanded)
+                out.append(expanded)
+    return out
+
+
+def index_espn_events(
+    category: str,
+    payload: dict,
+    target_index: Dict[Tuple[str, Tuple[str, str]], EspnGameInfo],
+) -> None:
+    cat = category.strip().lower()
+    for event in payload.get("events") or []:
+        comps = event.get("competitions") or []
+        if not comps:
+            continue
+        comp = comps[0]
+        competitors = comp.get("competitors") or []
+        if len(competitors) < 2:
+            continue
+        status_type = (event.get("status") or {}).get("type") or {}
+        state = str(status_type.get("state") or "").strip().lower()
+        if state not in ("pre", "in", "post"):
+            if status_type.get("completed") is True:
+                state = "post"
+            else:
+                continue
+        detail = str(status_type.get("shortDetail") or status_type.get("detail") or "").strip()
+        start_ms = _parse_iso_to_ms(event.get("date"))
+
+        t1 = competitors[0].get("team") or {}
+        t2 = competitors[1].get("team") or {}
+        v1 = _team_name_variants(t1)
+        v2 = _team_name_variants(t2)
+        if not v1 or not v2:
+            continue
+
+        logos: Dict[str, str] = {}
+        logo1 = t1.get("logo")
+        logo2 = t2.get("logo")
+        if logo1 and is_valid_http_url(logo1):
+            for v in v1:
+                logos[v] = logo1
+        if logo2 and is_valid_http_url(logo2):
+            for v in v2:
+                logos[v] = logo2
+
+        info = EspnGameInfo(state=state, start_timestamp_ms=start_ms, team_logos=logos, detail=detail)
+        for a in v1:
+            for b in v2:
+                pair = (a, b) if a <= b else (b, a)
+                key = (cat, pair)
+                existing = target_index.get(key)
+                # Prefer an active/scheduled game over an older completed one if both appear in [-1, 0, +1].
+                if existing is None or (existing.state == "post" and state in ("in", "pre")) or (existing.state == "pre" and state == "in"):
+                    target_index[key] = info
+
+
+def _fetch_espn_scoreboard(category: str, slug: str, date_str: str, timeout: int = 8) -> Tuple[str, Optional[dict]]:
+    url = f"https://site.api.espn.com/apis/site/v2/sports/{slug}/scoreboard?dates={date_str}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; sports-iptv-merger/1.0)"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout, context=_ssl_context()) as resp:
+            if resp.status == 200:
+                return (category, json.loads(resp.read().decode("utf-8", errors="replace")))
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+        return (category, None)
+    return (category, None)
+
+
+def fetch_espn_index(now_ms: int) -> Dict[Tuple[str, Tuple[str, str]], EspnGameInfo]:
+    now_dt = datetime.datetime.fromtimestamp(now_ms / 1000.0, tz=datetime.timezone.utc)
+    dates = [(now_dt + datetime.timedelta(days=offset)).strftime("%Y%m%d") for offset in (-1, 0, 1)]
+    index: Dict[Tuple[str, Tuple[str, str]], EspnGameInfo] = {}
+    tasks = [(cat, slug, d) for cat, slug in ESPN_SCOREBOARD_SLUGS for d in dates]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+        futures = [pool.submit(_fetch_espn_scoreboard, cat, slug, d) for cat, slug, d in tasks]
+        for fut in concurrent.futures.as_completed(futures):
+            cat, payload = fut.result()
+            if payload:
+                index_espn_events(cat, payload, index)
+    return index
+
+
+def lookup_espn_game(
+    ev: GroupedEvent,
+    espn_index: Optional[Dict[Tuple[str, Tuple[str, str]], EspnGameInfo]],
+) -> Optional[EspnGameInfo]:
+    if not espn_index:
+        return None
+    mkey = event_merge_key(ev.category, ev.team1, ev.team2)
+    if mkey is None:
+        return None
+    return espn_index.get(mkey)
+
+
 def merge_events_into_matches(
     existing_matches: Sequence[dict],
     events: Sequence[GroupedEvent],
     now_ms: int,
+    espn_index: Optional[Dict[Tuple[str, Tuple[str, str]], EspnGameInfo]] = None,
 ) -> Tuple[List[dict], int, int]:
     """
     Returns (merged_matches, merged_into_existing_count, standalone_added_count).
@@ -509,6 +669,28 @@ def merge_events_into_matches(
             target["stream_ads"] = combined
             merged_count += 1
         else:
+            espn_info = lookup_espn_game(ev, espn_index)
+            if espn_info is not None and espn_info.state == "post":
+                # Drop stale events that ESPN already marks FULL_TIME / FINAL.
+                continue
+
+            if espn_info is not None:
+                meta_keywords = "LIVE" if espn_info.state == "in" else "UPCOMING"
+                start_ts_ms = espn_info.start_timestamp_ms
+                n1 = normalize_team(ev.team1)
+                n2 = normalize_team(ev.team2)
+                logo1 = espn_info.team_logos.get(n1)
+                logo2 = espn_info.team_logos.get(n2)
+                description = espn_info.detail
+            else:
+                meta_keywords = "LIVE"
+                start_ts_ms = None
+                # doms9 attaches league/placeholder images rather than team crests;
+                # leave logo1/logo2 null for two-team matchups so clients fetch real crests.
+                logo1 = None if ev.team2 else (ev.logo_url if is_usable_event_logo(ev.logo_url) else None)
+                logo2 = None
+                description = ""
+
             standalone.append(
                 {
                     "id": ev.event_id,
@@ -517,16 +699,14 @@ def merge_events_into_matches(
                     "league_priority": 15 if ev.category in ("Football", "Basketball") else 25,
                     "team1": ev.team1,
                     "team2": ev.team2,
-                    # doms9 attaches league/placeholder images rather than team crests;
-                    # leave logo1/logo2 null for two-team matchups so clients fetch real crests.
-                    "logo1": None if ev.team2 else (ev.logo_url if is_usable_event_logo(ev.logo_url) else None),
-                    "logo2": None,
+                    "logo1": logo1,
+                    "logo2": logo2,
                     "date": None,
                     "time": None,
-                    "start_timestamp_ms": None,
+                    "start_timestamp_ms": start_ts_ms,
                     "timezone": "UTC",
-                    "description": "",
-                    "meta_keywords": "LIVE",
+                    "description": description,
+                    "meta_keywords": meta_keywords,
                     "official_tv": [],
                     "stream_ads": _strip_internal_fields(ev.streams),
                 }
@@ -642,12 +822,17 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     if events_raw and os.path.isfile(matches_path):
         event_entries = parse_m3u(events_raw)
         grouped = group_events(event_entries)
+        espn_index = fetch_espn_index(now_ms)
         with open(matches_path, encoding="utf-8") as fh:
             existing_matches = json.load(fh)
-        merged_matches, merged_cnt, standalone_cnt = merge_events_into_matches(existing_matches, grouped, now_ms)
+        merged_matches, merged_cnt, standalone_cnt = merge_events_into_matches(
+            existing_matches, grouped, now_ms, espn_index=espn_index
+        )
+        dropped_cnt = len(grouped) - merged_cnt - standalone_cnt
         print(
             f"[doms9] events.m3u8: entries={len(event_entries)} grouped={len(grouped)} "
-            f"merged_into_existing={merged_cnt} standalone_added={standalone_cnt} total={len(merged_matches)}"
+            f"merged_into_existing={merged_cnt} standalone_added={standalone_cnt} "
+            f"dropped_finished={dropped_cnt} espn_keys={len(espn_index)} total={len(merged_matches)}"
         )
         if not args.dry_run:
             with open(matches_path, "w", encoding="utf-8") as fh:

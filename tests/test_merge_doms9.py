@@ -111,6 +111,130 @@ class MergeDoms9Test(unittest.TestCase):
         self.assertEqual(s_cnt2, 3)
         self.assertEqual(len(merged2), len(merged1))
 
+    def test_espn_index_drops_finished_and_sets_upcoming_with_logos(self) -> None:
+        raw = "\n".join(
+            [
+                "#EXTM3U",
+                '#EXTINF:-1 tvg-id="Soccer.Dummy.us",[Premier League] Everton vs Manchester City 1 (STP)',
+                "https://cdn.example/everton.m3u8",
+                '#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us",[NBA] Boston Celtics vs Chicago Bulls | LP (STRMXHD)',
+                "https://cdn.example/celtics.m3u8",
+                '#EXTINF:-1 tvg-id="Live.Event.us",[NHL] Capitals vs Islanders (SRC)',
+                "https://cdn.example/nhl.m3u8",
+                '#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us",[NBA] Los Angeles Clippers vs Indiana Pacers (SRC)',
+                "https://cdn.example/lac.m3u8",
+                '#EXTINF:-1 tvg-id="Live.Event.us",[Cricket] Australia vs New Zealand (SRC)',
+                "https://cdn.example/crk.m3u8",
+                '#EXTINF:-1 tvg-id="Live.Event.us",[Liga Nacional de Básquet] San Martín vs Regatas Corrientes (SRC)',
+                "https://cdn.example/lnb.m3u8",
+            ]
+        )
+        grouped = mod.group_events(mod.parse_m3u(raw))
+        self.assertEqual(next(g for g in grouped if g.team1 == "Australia").category, "Cricket")
+        self.assertEqual(next(g for g in grouped if g.team1 == "San Martín").category, "Basketball")
+        espn_index = {}
+        mod.index_espn_events(
+            "Football",
+            {
+                "events": [
+                    {
+                        "date": "2026-12-29T20:15Z",
+                        "status": {"type": {"state": "post", "completed": True, "shortDetail": "FT"}},
+                        "competitions": [
+                            {
+                                "competitors": [
+                                    {"team": {"displayName": "Everton", "logo": "https://img.example/eve.png"}},
+                                    {"team": {"displayName": "Manchester City", "logo": "https://img.example/mci.png"}},
+                                ]
+                            }
+                        ],
+                    }
+                ]
+            },
+            espn_index,
+        )
+        mod.index_espn_events(
+            "Basketball",
+            {
+                "events": [
+                    {
+                        "date": "2026-12-31T01:00Z",
+                        "status": {"type": {"state": "pre", "completed": False, "shortDetail": "8:00 PM EST"}},
+                        "competitions": [
+                            {
+                                "competitors": [
+                                    {"team": {"displayName": "Boston Celtics", "logo": "https://img.example/bos.png"}},
+                                    {"team": {"displayName": "Chicago Bulls", "logo": "https://img.example/chi.png"}},
+                                ]
+                            }
+                        ],
+                    },
+                    {
+                        "date": "2026-12-30T00:00Z",
+                        "status": {"type": {"state": "post", "completed": True, "shortDetail": "Final"}},
+                        "competitions": [
+                            {
+                                "competitors": [
+                                    {"team": {"displayName": "LA Clippers", "logo": "https://img.example/lac.png"}},
+                                    {"team": {"displayName": "Indiana Pacers", "logo": "https://img.example/ind.png"}},
+                                ]
+                            }
+                        ],
+                    },
+                ]
+            },
+            espn_index,
+        )
+        mod.index_espn_events(
+            "Other Sports",
+            {
+                "events": [
+                    {
+                        "date": "2026-12-30T21:00Z",
+                        "status": {"type": {"state": "in", "completed": False, "shortDetail": "2nd 12:34"}},
+                        "competitions": [
+                            {
+                                "competitors": [
+                                    {
+                                        "team": {
+                                            "displayName": "Washington Capitals",
+                                            "shortDisplayName": "Capitals",
+                                            "logo": "https://img.example/cap.png",
+                                        }
+                                    },
+                                    {
+                                        "team": {
+                                            "displayName": "New York Islanders",
+                                            "shortDisplayName": "Islanders",
+                                            "logo": "https://img.example/nyi.png",
+                                        }
+                                    },
+                                ]
+                            }
+                        ],
+                    }
+                ]
+            },
+            espn_index,
+        )
+        merged, m_cnt, s_cnt = mod.merge_events_into_matches([], grouped, 1_798_651_000_000, espn_index=espn_index)
+        self.assertEqual(m_cnt, 0)
+        self.assertEqual(s_cnt, 4)
+        self.assertFalse(any("Everton" in m["team1"] for m in merged))
+        self.assertFalse(any("Clippers" in m["team1"] for m in merged))
+
+        nba = next(m for m in merged if m["team1"] == "Boston Celtics")
+        self.assertEqual(nba["meta_keywords"], "UPCOMING")
+        self.assertIsNotNone(nba["start_timestamp_ms"])
+        self.assertEqual(nba["logo1"], "https://img.example/bos.png")
+        self.assertEqual(nba["logo2"], "https://img.example/chi.png")
+
+        nhl = next(m for m in merged if m["category"] == "Other Sports")
+        self.assertEqual(nhl["meta_keywords"], "LIVE")
+        self.assertEqual(nhl["logo1"], "https://img.example/cap.png")
+        self.assertEqual(nhl["logo2"], "https://img.example/nyi.png")
+        self.assertEqual(nhl["description"], "2nd 12:34")
+
     def test_m3u_merge_dedupes_and_is_idempotent(self) -> None:
         existing = "\n".join(
             [
