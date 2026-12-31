@@ -1,103 +1,5 @@
 [
   {
-    "id": "foot_401900844_20261231",
-    "category": "Football",
-    "event_name": "Saudi Pro League",
-    "league_priority": 21,
-    "team1": "Al Ettifaq",
-    "team2": "Al Fayha",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
-    "date": "2026-12-31",
-    "time": "07:10 PM",
-    "start_timestamp_ms": 1798722600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Prince Mohammed Bin Fahd Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
-      },
-      {
-        "title": "Fox Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401900842_20261231",
-    "category": "Football",
-    "event_name": "Saudi Pro League",
-    "league_priority": 21,
-    "team1": "Al Kholood",
-    "team2": "Al Hazem",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
-    "date": "2026-12-31",
-    "time": "09:10 PM",
-    "start_timestamp_ms": 1798729800000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Al-Hazm Club Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
-      },
-      {
-        "title": "Fox Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "foot_401900843_20261231",
     "category": "Football",
     "event_name": "Saudi Pro League",
@@ -110,15 +12,15 @@
     "time": "11:00 PM",
     "start_timestamp_ms": 1798736400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Prince Abdullah Al-Faisal Stadiu",
-    "meta_keywords": "UPCOMING",
+    "description": "2 : 1 | 90'+2'",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
         "title": "FOX Deportes USA",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/fox_deportes_usa/mono.m3u8?token=4ced89d5ff4edfc16a132bcbafe6d59b0a8eb9c8-9d-1798727415-1798673415",
+        "url": "https://khala.futvivosk.com/global/fox_deportes_usa/mono.m3u8?token=61fa716ea36e16120b1c30569c27aab2c66f0b1b-5d-1798774218-1798720218",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -2638,55 +2540,6 @@
     ]
   },
   {
-    "id": "crick_1525673_20270103",
-    "category": "Cricket",
-    "event_name": "England tour of South Africa 2026/27",
-    "league_priority": 11,
-    "team1": "South Africa",
-    "team2": "England",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/3.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1.png",
-    "date": "2027-01-03",
-    "time": "02:30 PM",
-    "start_timestamp_ms": 1798965000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Newlands, Cape Town",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1529241_20270103",
     "category": "Cricket",
     "event_name": "Zimbabwe tour of India 2026/27",
@@ -2732,6 +2585,55 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1525673_20270103",
+    "category": "Cricket",
+    "event_name": "England tour of South Africa 2026/27",
+    "league_priority": 11,
+    "team1": "South Africa",
+    "team2": "England",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/3.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1.png",
+    "date": "2027-01-03",
+    "time": "02:30 PM",
+    "start_timestamp_ms": 1798965000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Newlands, Cape Town",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/T-Sports/index.m3u8"
+      },
+      {
+        "title": "T Sports HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
       }
     ]
   },
@@ -5990,6 +5892,104 @@
     ]
   },
   {
+    "id": "crick_1528714_20270108",
+    "category": "Cricket",
+    "event_name": "New Zealand tour of Australia 2026/27",
+    "league_priority": 11,
+    "team1": "Australia",
+    "team2": "New Zealand",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/5.png",
+    "date": "2027-01-08",
+    "time": "05:30 AM",
+    "start_timestamp_ms": 1799364600000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Sydney Cricket Ground",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      },
+      {
+        "title": "PTV Sports",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1545525_20270108",
+    "category": "Cricket",
+    "event_name": "Big Bash League",
+    "league_priority": 14,
+    "team1": "Brisbane Heat",
+    "team2": "Perth Scorchers",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509668.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509670.png",
+    "date": "2027-01-08",
+    "time": "02:15 PM",
+    "start_timestamp_ms": 1799396100000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "Star Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+      },
+      {
+        "title": "Star Sports 2 Telugu (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
+      }
+    ]
+  },
+  {
     "id": "foot_401945485_20270108",
     "category": "Football",
     "event_name": "Spanish Copa del Rey",
@@ -6197,59 +6197,552 @@
     ]
   },
   {
-    "id": "doms_ev_aew_dynamite_be7b3e8196",
-    "category": "Other Sports",
-    "event_name": "AEW",
-    "league_priority": 25,
-    "team1": "AEW Dynamite",
-    "team2": "",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
+    "id": "foot_401900832_20270108",
+    "category": "Football",
+    "event_name": "Saudi Pro League",
+    "league_priority": 21,
+    "team1": "Al Faisaly",
+    "team2": "Al Hilal",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+    "date": "2027-01-08",
+    "time": "07:35 PM",
+    "start_timestamp_ms": 1799415300000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Al Majma'a Sport City Stadium",
+    "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
       {
-        "title": "Live Stream (iSTRMEAST)",
-        "quality": "Live",
-        "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/54227/load-playlist",
-        "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/54227?ad=111",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Fox Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/T-Sports/index.m3u8"
       }
     ]
   },
   {
-    "id": "doms_ev_saprissa_cartagin_s_ebc2588b84",
+    "id": "foot_401900834_20270108",
+    "category": "Football",
+    "event_name": "Saudi Pro League",
+    "league_priority": 21,
+    "team1": "Al Khaleej",
+    "team2": "Al Taawoun",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
+    "date": "2027-01-08",
+    "time": "08:45 PM",
+    "start_timestamp_ms": 1799419500000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Prince Mohammed Bin Fahd Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Fox Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/T-Sports/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401900837_20270108",
+    "category": "Football",
+    "event_name": "Saudi Pro League",
+    "league_priority": 21,
+    "team1": "Al Ahli",
+    "team2": "Al Diriyah",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
+    "date": "2027-01-08",
+    "time": "11:00 PM",
+    "start_timestamp_ms": 1799427600000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Prince Abdullah Al-Faisal Stadiu",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Fox Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/T-Sports/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401925374_20270108",
+    "category": "Football",
+    "event_name": "Indian Super League (ISL)",
+    "league_priority": 22,
+    "team1": "Chennaiyin FC",
+    "team2": "Odisha FC",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/18000.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/17998.png",
+    "date": "2027-01-08",
+    "time": "08:00 PM",
+    "start_timestamp_ms": 1799416800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Jawaharlal Nehru Stadium (Chenna",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "Star Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+      },
+      {
+        "title": "Star Sports 2 Telugu (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
+      },
+      {
+        "title": "DD Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+      },
+      {
+        "title": "DD Sports HD",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939119_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Leicester City",
+    "team2": "Wigan Athletic",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/350.png",
+    "date": "2027-01-09",
+    "time": "01:30 AM",
+    "start_timestamp_ms": 1799436600000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "King Power Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939121_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Southampton",
+    "team2": "Millwall",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+    "date": "2027-01-09",
+    "time": "01:30 AM",
+    "start_timestamp_ms": 1799436600000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "St. Mary's Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939110_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Wolverhampton Wanderers",
+    "team2": "Everton",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "date": "2027-01-09",
+    "time": "01:30 AM",
+    "start_timestamp_ms": 1799436600000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Molineux Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939126_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Bradford City",
+    "team2": "Arsenal",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "date": "2027-01-09",
+    "time": "01:45 AM",
+    "start_timestamp_ms": 1799437500000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Valley Parade",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN2",
+      "ESPN Deportes"
+    ],
+    "stream_ads": [
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401882742_20270109",
+    "category": "Football",
+    "event_name": "Spanish LaLiga",
+    "league_priority": 16,
+    "team1": "Elche",
+    "team2": "Getafe",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+    "date": "2027-01-09",
+    "time": "02:00 AM",
+    "start_timestamp_ms": 1799438400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Estadio Martínez Valero",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 Eurasia (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://stream.mcquack.net/234/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401884691_20270109",
+    "category": "Football",
+    "event_name": "German Bundesliga",
+    "league_priority": 19,
+    "team1": "Borussia Dortmund",
+    "team2": "Mainz",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+    "date": "2027-01-09",
+    "time": "01:30 AM",
+    "start_timestamp_ms": 1799436600000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Signal Iduna Park",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_florida_gators_nebraska_corn_40074bb1c1",
     "category": "Other Sports",
-    "event_name": "CRC 1",
+    "event_name": "American Football",
     "league_priority": 25,
-    "team1": "Saprissa",
-    "team2": "Cartaginés",
-    "logo1": null,
-    "logo2": null,
+    "team1": "Florida Gators",
+    "team2": "Nebraska Cornhuskers",
+    "logo1": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798736400000,
     "timezone": "UTC",
-    "description": "",
+    "description": "13:32 - 3rd",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-01f468d55dbd566dc136.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-cdbb9a50f0d3fb8800bb.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
       {
         "title": "English",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://edge3.candyshop.st/live3/tv401955589/index.m3u8?st=OJEI5Qd7f6riBGnTLQ3sow&e=1798702205",
+        "url": "https://edge3.candyshop.st/live3/tv401874429/index.m3u8?st=epkp21UosKXot22TN-iKTg&e=1798747205",
         "headers": {
-          "Referer": "https://xstream.st/livetv.php?stream=tv401955589",
+          "Referer": "https://xstream.st/livetv.php?stream=tv401874429",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         "_source": "doms9"
@@ -6257,12 +6750,171 @@
     ]
   },
   {
-    "id": "doms_ev_germany_u20_slovakia_u20_64289afcfc",
+    "id": "doms_ev_smu_mustangs_ucla_bruins_0b0adfa6f0",
     "category": "Other Sports",
-    "event_name": "Hockey World Cup U20",
+    "event_name": "American Football",
     "league_priority": 25,
-    "team1": "Germany U20",
-    "team2": "Slovakia U20",
+    "team1": "SMU Mustangs",
+    "team2": "UCLA Bruins",
+    "logo1": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": 1798743600000,
+    "timezone": "UTC",
+    "description": "12/31 - 2:00 PM EST",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-77c2f3a61c2d8f2bcc4f.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://edge.candyshop.st/live3/tv401874396/index.m3u8?st=uKYVeCUqyD_XffnCtne2FQ&e=1798752606",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401874396",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_san_antonio_spurs_charlotte__d18b769b6a",
+    "category": "Basketball",
+    "event_name": "Basketball",
+    "league_priority": 15,
+    "team1": "San Antonio Spurs",
+    "team2": "Charlotte Hornets",
+    "logo1": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": 1798740000000,
+    "timezone": "UTC",
+    "description": "6:32 - 2nd",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-6f0c5b481535889a9d24.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-1d39074627a0f9f9a2af.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.55/hls/J888AAAA.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Feed 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://live-ng.kinescopecdn.net/d67425d6-f418-43d7-9726-3a9472e9e892/master.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Live Stream (iSTRMEAST)",
+        "quality": "Live",
+        "type": "hls",
+        "url": "https://chatgpt.hereisman.net/playlist/63765/load-playlist",
+        "headers": {
+          "Referer": "https://gooz.aapmains.net/new-stream-embed/63765?ad=111",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Inglés 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://bgvnzw5k.fubo18.com/nba01/mono.m3u8?token=849d65d4d8f7f0f2580f5aa566aab7a7012b11a5-17-1798757106-1798739106",
+        "headers": {
+          "Referer": "https://la18tv.su/vivo/canales.php?stream=nba01",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Live Stream (MP66)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://node-b351e589.4587.website/6b3708a5.28065365i5c3b601d.217df.9fd6b7cc/free.live.sportsnet/master.m3u8",
+        "headers": {
+          "Referer": "https://nba24all.ir",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://edge1.candyshop.st/live3/tv401910226/index.m3u8?st=WpxJHUNVBXM-MG_T5cZiaA&e=1798750806",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401910226",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "NBA League Pass 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://khala.futvivosk.com/global/nba1/mono.m3u8?token=cd520e353f764acaf69c048a561a2e8baa04d0d6-38-1798774211-1798720211",
+        "headers": {
+          "Referer": "https://streamxhd1.com/live1.php?stream=nba1",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_mafia_boxing_ratiba_ya_vitas_04902c4e87",
+    "category": "Other Sports",
+    "event_name": "Boxing",
+    "league_priority": 25,
+    "team1": "Mafia Boxing Ratiba ya Vitasa",
+    "team2": "",
     "logo1": null,
     "logo2": null,
     "date": null,
@@ -6277,7 +6929,7 @@
         "title": "Live Stream (FAWA)",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://193.47.62.41/hls/D444AAAAAQQQ.m3u8",
+        "url": "http://193.47.62.41/hls/S777a.m3u8",
         "headers": {
           "Referer": "http://www.fawanews.sc/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -6287,11 +6939,202 @@
     ]
   },
   {
-    "id": "doms_ev_76ers_suns_0120ee3504",
-    "category": "Basketball",
-    "event_name": "NBA",
+    "id": "doms_ev_nebraska_florida_f56ab3db55",
+    "category": "Other Sports",
+    "event_name": "CFB",
+    "league_priority": 25,
+    "team1": "Nebraska",
+    "team2": "Florida",
+    "logo1": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": 1798736400000,
+    "timezone": "UTC",
+    "description": "13:32 - 3rd",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (iSTRMEAST)",
+        "quality": "Live",
+        "type": "hls",
+        "url": "https://chatgpt.hereisman.net/playlist/63751/load-playlist",
+        "headers": {
+          "Referer": "https://gooz.aapmains.net/new-stream-embed/63751?ad=111",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_correcaminos_uat_atl_tico_de_7d161440eb",
+    "category": "Football",
+    "event_name": "CLUB FRIENDLY",
     "league_priority": 15,
-    "team1": "76ers @ Suns",
+    "team1": "Correcaminos UAT",
+    "team2": "Atlético de San Luis",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://edge2.candyshop.st/live3/tv401942559/index.m3u8?st=xfYjyEXpFMf2wROovoHavg&e=1798750807",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401942559",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_necaxa_quer_taro_a9e6cc2663",
+    "category": "Football",
+    "event_name": "CLUB FRIENDLY",
+    "league_priority": 15,
+    "team1": "Necaxa",
+    "team2": "Querétaro",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://edge.candyshop.st/live3/tv401942535/index.m3u8?st=lkkWQgz6FVxtmn0f7lAW7w&e=1798750808",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401942535",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_puebla_atlante_8024fe6a60",
+    "category": "Football",
+    "event_name": "CLUB FRIENDLY",
+    "league_priority": 15,
+    "team1": "Puebla",
+    "team2": "Atlante",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://candyshop.st/live3/tv401942566/index.m3u8?st=YR_wCIMkQWHgD4Qbv-E4Pw&e=1798750806",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401942566",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_tapat_o_le_n_9b7d7b49b5",
+    "category": "Football",
+    "event_name": "CLUB FRIENDLY",
+    "league_priority": 15,
+    "team1": "Tapatío",
+    "team2": "León",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://edge1.candyshop.st/live3/tv401956652/index.m3u8?st=98tnTSfv3XJebBcjaULLTw&e=1798750808",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401956652",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_latvia_u20_switzerland_u20_8d26e32408",
+    "category": "Other Sports",
+    "event_name": "Hockey World Cup U20",
+    "league_priority": 25,
+    "team1": "Latvia U20",
+    "team2": "Switzerland U20",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.55/hls/J888AAA.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Live Stream (iSTRMEAST)",
+        "quality": "Live",
+        "type": "hls",
+        "url": "https://chatgpt.hereisman.net/playlist/63748/load-playlist",
+        "headers": {
+          "Referer": "https://gooz.aapmains.net/new-stream-embed/63748?ad=111",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_horse_racing_1_5268211350",
+    "category": "Other Sports",
+    "event_name": "Horse Racing",
+    "league_priority": 25,
+    "team1": "Horse Racing 1",
     "team2": "",
     "logo1": null,
     "logo2": null,
@@ -6304,12 +7147,236 @@
     "official_tv": [],
     "stream_ads": [
       {
-        "title": "Main Feed",
+        "title": "Live Stream (FAWA)",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://bsj.futx.nx.kg/suns/index.m3u8?token=dc337d83f0c6a2c642d0309b452536ce29c21d5b-73ae933fd4a491ea74af11671e09aa99-1798695006-1798680306",
+        "url": "http://193.47.62.55/hls/vavavava.m3u8",
         "headers": {
-          "Referer": "https://www.futbol-x.top",
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_horse_racing_2_ae1320c2a1",
+    "category": "Other Sports",
+    "event_name": "Horse Racing",
+    "league_priority": 25,
+    "team1": "Horse Racing 2",
+    "team2": "",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.55/hls/vavavavaq.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_carolina_hurricanes_detroit__51d4aa13f8",
+    "category": "Other Sports",
+    "event_name": "Ice Hockey",
+    "league_priority": 25,
+    "team1": "Carolina Hurricanes",
+    "team2": "Detroit Red Wings",
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": 1798743600000,
+    "timezone": "UTC",
+    "description": "12/31 - 2:00 PM EST",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-95ff83c6161df74c5111.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://candyshop.st/live3/tv401893036/index.m3u8?st=x85cOq2GwgBHTVO_OF0f8g&e=1798752607",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401893036",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_montreal_canadiens_tampa_bay_cf8393fa6f",
+    "category": "Other Sports",
+    "event_name": "Ice Hockey",
+    "league_priority": 25,
+    "team1": "Montreal Canadiens",
+    "team2": "Tampa Bay Lightning",
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": 1798743600000,
+    "timezone": "UTC",
+    "description": "12/31 - 2:00 PM EST",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-417d1cb71976f1c5fb6f.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://edge2.candyshop.st/live3/tv401893037/index.m3u8?st=UqPLz7TRdJT6uTQThd-KaA&e=1798752608",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401893037",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_pittsburgh_penguins_ottawa_s_c7861563ee",
+    "category": "Other Sports",
+    "event_name": "Ice Hockey",
+    "league_priority": 25,
+    "team1": "Pittsburgh Penguins",
+    "team2": "Ottawa Senators",
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": 1798743600000,
+    "timezone": "UTC",
+    "description": "12/31 - 2:00 PM EST",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-10480fd6f1deb7c1bbc3.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://edge2.candyshop.st/live3/tv401893035/index.m3u8?st=iAkGP7opAdhcKv6y8nAX_Q&e=1798752607",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401893035",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_washington_capitals_columbus_f3cf53749f",
+    "category": "Other Sports",
+    "event_name": "Ice Hockey",
+    "league_priority": 25,
+    "team1": "Washington Capitals",
+    "team2": "Columbus Blue Jackets",
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": 1798743600000,
+    "timezone": "UTC",
+    "description": "12/31 - 2:00 PM EST",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Feed 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://sportsbite.org/selfhost/cdn/s-4cc7189d9aef9d626e4c.m3u8?cdn=1",
+        "headers": {
+          "Referer": "https://sportsbite.org",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "English",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://candyshop.st/live3/tv401893038/index.m3u8?st=KAfXCoIKHcFtqj5Z0SE5Bg&e=1798752609",
+        "headers": {
+          "Referer": "https://xstream.st/livetv.php?stream=tv401893038",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_naft_missan_karbala_415fdd9088",
+    "category": "Football",
+    "event_name": "Iraq Stars League",
+    "league_priority": 15,
+    "team1": "Naft Missan",
+    "team2": "Karbala",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.41/hls/F777AA.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         "_source": "doms9"
@@ -6337,7 +7404,7 @@
         "title": "NBA League Pass 6",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba6/mono.m3u8?token=72ea5c060b4d815708e72d3f8fdab8b916cbccec-4f-1798727412-1798673412",
+        "url": "https://khala.futvivosk.com/global/nba6/mono.m3u8?token=cc0430f4b120c46795381d49f56b4fa008b9f1d7-00-1798774215-1798720215",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=nba6",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -6367,7 +7434,7 @@
         "title": "NBA League Pass 5",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba5/mono.m3u8?token=7dd09be3ad40ca4767d6677bfa7d3c27e2412a75-ea-1798727410-1798673410",
+        "url": "https://khala.futvivosk.com/global/nba5/mono.m3u8?token=9c80f3b38eaae49b103bc98dbe52d77e947b9559-69-1798774214-1798720214",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=nba5",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -6378,39 +7445,9 @@
         "title": "Prime Video 1",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/amazon1/mono.m3u8?token=3039c13e1ba8fbfac8376d1c4a0d70754c825e9a-3f-1798727411-1798673411",
+        "url": "https://khala.futvivosk.com/global/amazon1/mono.m3u8?token=5ddf782500b446daf91162e169f2b7761a940d38-3d-1798774215-1798720215",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=amazon1",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_knicks_jazz_ea3d7bc098",
-    "category": "Basketball",
-    "event_name": "NBA",
-    "league_priority": 15,
-    "team1": "Knicks @ Jazz",
-    "team2": "",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Main Feed",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://bsj.futx.nx.kg/knicks/index.m3u8?token=5127b678b0efa674c5a2d1ce6152ce9f745ed291-d428726054b28e513020b159d91de540-1798695006-1798680306",
-        "headers": {
-          "Referer": "https://www.futbol-x.top",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         "_source": "doms9"
@@ -6438,7 +7475,7 @@
         "title": "NBA League Pass 3",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba3/mono.m3u8?token=94d23556a0159c86ed742a183aff1092553e9b8b-2c-1798727409-1798673409",
+        "url": "https://khala.futvivosk.com/global/nba3/mono.m3u8?token=bb263b9c0c6d8815f3dba61fdda85f513c616846-29-1798774212-1798720212",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=nba3",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -6468,7 +7505,7 @@
         "title": "NBA League Pass 7",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba7/mono.m3u8?token=8abd0fe038392cbbf325ab6d2332ca94ea7b329e-96-1798727413-1798673413",
+        "url": "https://khala.futvivosk.com/global/nba7/mono.m3u8?token=e8de5e417a7039a1963d43bbdb168c2f485e986d-e0-1798774216-1798720216",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=nba7",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -6498,7 +7535,7 @@
         "title": "NBA League Pass 8",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba8/mono.m3u8?token=4ceb04c32b4fd446b4685ff6b3d758e03f13d5e5-8e-1798727413-1798673413",
+        "url": "https://khala.futvivosk.com/global/nba8/mono.m3u8?token=ad0fe90a900374328e2ddf636a160a17976efb40-23-1798774217-1798720217",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=nba8",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -6528,7 +7565,7 @@
         "title": "NBA League Pass 2",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba2/mono.m3u8?token=e555b9abf31223d585cb61c8b17c0e74ca1c7a01-a2-1798727408-1798673408",
+        "url": "https://khala.futvivosk.com/global/nba2/mono.m3u8?token=473d5ad99b29b9a887c89f1f0be2344dd2d39b47-52-1798774211-1798720211",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=nba2",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -6558,7 +7595,7 @@
         "title": "NBA League Pass 9",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba9/mono.m3u8?token=13276b2ec022ee1e298e41692ee16917089f281e-87-1798727414-1798673414",
+        "url": "https://khala.futvivosk.com/global/nba9/mono.m3u8?token=9ded352270a6d960731f5b71dd575e0b6a291f40-93-1798774218-1798720218",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=nba9",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -6588,7 +7625,7 @@
         "title": "NBA League Pass 4",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba4/mono.m3u8?token=e122ed2b7d9b2c7cf3a16e5faad3d6c25c92bd67-36-1798727409-1798673409",
+        "url": "https://khala.futvivosk.com/global/nba4/mono.m3u8?token=f82b6e248ad9b4b08ab540aba52bb8850813cb70-d8-1798774213-1798720213",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=nba4",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -6598,13 +7635,13 @@
     ]
   },
   {
-    "id": "doms_ev_rockets_warriors_40337f1f84",
+    "id": "doms_ev_spurs_hornets_0e421097c7",
     "category": "Basketball",
     "event_name": "NBA",
     "league_priority": 15,
-    "team1": "Rockets @ Warriors",
+    "team1": "Spurs @ Hornets",
     "team2": "",
-    "logo1": null,
+    "logo1": "https://imgsharehub.com/i/5zifrxh8.webp",
     "logo2": null,
     "date": null,
     "time": null,
@@ -6618,7 +7655,7 @@
         "title": "Main Feed",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://bsj.futx.nx.kg/rock/index.m3u8?token=c798c8be009bc0a69eeb8f8b6aabfea3cf6e689c-32eb8bd495a72e51504ef8ecb12afe22-1798698605-1798683905",
+        "url": "https://ghj.futbolx.ryzn.pro/spurs/index.m3u8?token=ca620b42bac4299af268e410229c88bb45b99f85-27d3bf4a1e22f79f76bcc112ee4c371c-1798754405-1798739705",
         "headers": {
           "Referer": "https://www.futbol-x.top",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -6628,49 +7665,19 @@
     ]
   },
   {
-    "id": "doms_ev_san_antonio_spurs_charlotte__6cc05eeff1",
-    "category": "Basketball",
-    "event_name": "NBA",
-    "league_priority": 15,
-    "team1": "San Antonio Spurs",
-    "team2": "Charlotte Hornets",
-    "logo1": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": 1798740000000,
-    "timezone": "UTC",
-    "description": "12/31 - 1:00 PM EST",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "NBA League Pass 1",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/nba1/mono.m3u8?token=f3ed6d813dd9bc6e9e2e35dca8629f0b938ccd89-ac-1798727406-1798673406",
-        "headers": {
-          "Referer": "https://streamxhd1.com/live1.php?stream=nba1",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_utah_miami_fl_cf3efaf4bb",
+    "id": "doms_ev_nebraska_florida_gators_91b94d4dfb",
     "category": "Other Sports",
     "event_name": "NCAA American Football",
     "league_priority": 25,
-    "team1": "Utah",
-    "team2": "Miami FL",
-    "logo1": null,
-    "logo2": null,
+    "team1": "Nebraska",
+    "team2": "Florida Gators",
+    "logo1": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
     "date": null,
     "time": null,
-    "start_timestamp_ms": null,
+    "start_timestamp_ms": 1798736400000,
     "timezone": "UTC",
-    "description": "",
+    "description": "13:32 - 3rd",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -6678,7 +7685,7 @@
         "title": "Live Stream (FAWA)",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://193.47.62.44/hls/QAQAQA.m3u8",
+        "url": "http://193.47.62.59/hls/J888.m3u8",
         "headers": {
           "Referer": "http://www.fawanews.sc/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -6688,42 +7695,12 @@
     ]
   },
   {
-    "id": "doms_ev_oregon_state_beavers_western_546cd3b924",
-    "category": "Other Sports",
-    "event_name": "NCAA Interdivisional",
-    "league_priority": 25,
-    "team1": "Oregon State Beavers",
-    "team2": "Western Oregon Wolves",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (iSTRMEAST)",
-        "quality": "Live",
-        "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63742/load-playlist",
-        "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63742?ad=111",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_georgetown_xavier_50e7a00cae",
+    "id": "doms_ev_appalachian_state_troy_43d9dc8e0b",
     "category": "Other Sports",
     "event_name": "NCAA Men",
     "league_priority": 25,
-    "team1": "Georgetown",
-    "team2": "Xavier",
+    "team1": "Appalachian State",
+    "team2": "Troy",
     "logo1": null,
     "logo2": null,
     "date": null,
@@ -6738,9 +7715,9 @@
         "title": "Live Stream (iSTRMEAST)",
         "quality": "Live",
         "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63731/load-playlist",
+        "url": "https://chatgpt.hereisman.net/playlist/63766/load-playlist",
         "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63731?ad=111",
+          "Referer": "https://gooz.aapmains.net/new-stream-embed/63766?ad=111",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         "_source": "doms9"
@@ -6748,222 +7725,12 @@
     ]
   },
   {
-    "id": "doms_ev_georgia_tech_duke_0e6ea6fe41",
-    "category": "Other Sports",
-    "event_name": "NCAA Men",
-    "league_priority": 25,
-    "team1": "Georgia Tech",
-    "team2": "Duke",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (iSTRMEAST)",
-        "quality": "Live",
-        "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63727/load-playlist",
-        "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63727?ad=111",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_memphis_east_carolina_36f32a6bfa",
-    "category": "Other Sports",
-    "event_name": "NCAA Men",
-    "league_priority": 25,
-    "team1": "Memphis",
-    "team2": "East Carolina",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (iSTRMEAST)",
-        "quality": "Live",
-        "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63740/load-playlist",
-        "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63740?ad=111",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_siu_edwardsville_lindenwood__5b20b717c8",
-    "category": "Other Sports",
-    "event_name": "NCAA Men",
-    "league_priority": 25,
-    "team1": "SIU Edwardsville",
-    "team2": "Lindenwood Lions",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (iSTRMEAST)",
-        "quality": "Live",
-        "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63737/load-playlist",
-        "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63737?ad=111",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_st_bonaventure_vcu_bd3f143672",
-    "category": "Other Sports",
-    "event_name": "NCAA Men",
-    "league_priority": 25,
-    "team1": "St. Bonaventure",
-    "team2": "VCU",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (iSTRMEAST)",
-        "quality": "Live",
-        "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63734/load-playlist",
-        "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63734?ad=111",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_tulsa_south_florida_a1b36aa815",
-    "category": "Other Sports",
-    "event_name": "NCAA Men",
-    "league_priority": 25,
-    "team1": "Tulsa",
-    "team2": "South Florida",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (iSTRMEAST)",
-        "quality": "Live",
-        "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63730/load-playlist",
-        "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63730?ad=111",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_virginia_tech_louisville_9874b95dc9",
-    "category": "Other Sports",
-    "event_name": "NCAA Men",
-    "league_priority": 25,
-    "team1": "Virginia Tech",
-    "team2": "Louisville",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (iSTRMEAST)",
-        "quality": "Live",
-        "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63733/load-playlist",
-        "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63733?ad=111",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_wisconsin_colorado_st_5ee3efb012",
-    "category": "Other Sports",
-    "event_name": "NCAA Men",
-    "league_priority": 25,
-    "team1": "Wisconsin",
-    "team2": "Colorado St.",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (iSTRMEAST)",
-        "quality": "Live",
-        "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63732/load-playlist",
-        "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63732?ad=111",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_new_mexico_lobos_utep_miners_6149300900",
+    "id": "doms_ev_boston_college_eagles_louisv_123479e870",
     "category": "Other Sports",
     "event_name": "NCAA Women",
     "league_priority": 25,
-    "team1": "New Mexico Lobos",
-    "team2": "UTEP Miners",
+    "team1": "Boston College Eagles",
+    "team2": "Louisville Cardinals",
     "logo1": null,
     "logo2": null,
     "date": null,
@@ -6978,9 +7745,9 @@
         "title": "Live Stream (iSTRMEAST)",
         "quality": "Live",
         "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63735/load-playlist",
+        "url": "https://chatgpt.hereisman.net/playlist/63749/load-playlist",
         "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63735?ad=111",
+          "Referer": "https://gooz.aapmains.net/new-stream-embed/63749?ad=111",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         "_source": "doms9"
@@ -6988,12 +7755,12 @@
     ]
   },
   {
-    "id": "doms_ev_ucla_bruins_northwestern_wil_faeb86e10c",
+    "id": "doms_ev_maine_black_bears_vermont_ca_b87c91c74c",
     "category": "Other Sports",
     "event_name": "NCAA Women",
     "league_priority": 25,
-    "team1": "UCLA Bruins",
-    "team2": "Northwestern Wildcats",
+    "team1": "Maine Black Bears",
+    "team2": "Vermont Catamounts",
     "logo1": null,
     "logo2": null,
     "date": null,
@@ -7008,9 +7775,39 @@
         "title": "Live Stream (iSTRMEAST)",
         "quality": "Live",
         "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63738/load-playlist",
+        "url": "https://chatgpt.hereisman.net/playlist/63752/load-playlist",
         "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63738?ad=111",
+          "Referer": "https://gooz.aapmains.net/new-stream-embed/63752?ad=111",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_florida_nebraska_9878533626",
+    "category": "Other Sports",
+    "event_name": "NCAAF",
+    "league_priority": 25,
+    "team1": "Florida @ Nebraska",
+    "team2": "",
+    "logo1": "https://imgsharehub.com/i/rzp5heu6.webp",
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Main Feed",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://ghj.futbolx.ryzn.pro/flor/index.m3u8?token=aa0413294ecc686d6beee3de744afa24cebfc9c0-215b998948cf100c832a64c124c0b6fb-1798750805-1798736105",
+        "headers": {
+          "Referer": "https://www.futbol-x.top",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         "_source": "doms9"
@@ -7038,7 +7835,7 @@
         "title": "ESPN 5",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/espn5/mono.m3u8?token=e2175b505755c2dbdda757861862c34e60994546-6d-1798727416-1798673416",
+        "url": "https://khala.futvivosk.com/global/espn5/mono.m3u8?token=4313eece8dc3ff38216c2e502734bca1e7d73a14-5e-1798774219-1798720219",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=espn5",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -7049,7 +7846,7 @@
         "title": "FOX Sports 3 AR",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/fox3ar/mono.m3u8?token=9b942fd67442afe379afa3e31fdfd1406d95b201-07-1798727417-1798673417",
+        "url": "https://khala.futvivosk.com/global/fox3ar/mono.m3u8?token=ec990681b10b1991e430c26ea31a6e9ce83acbbd-a0-1798774220-1798720220",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=fox3ar",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -7079,7 +7876,7 @@
         "title": "Live Stream (WEBCAST)",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://webcast-origin.b-cdn.net/bcdn_token=T8Y8dtEJBa5b6tlEi7laxuPT_UJ0TPcz0oS-OAzKXE4&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF1JI8oJfhfsr3J4OxzBxnS%2F&expires=1798687926/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF1JI8oJfhfsr3J4OxzBxnS/52.m3u8",
+        "url": "https://webcast-origin.b-cdn.net/bcdn_token=WMBcnGYymGxs08X_5uFz-4IT1o6mC9AywizG0G1J_ZQ&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF1JI8oJfhfsr3J4OxzBxnS%2F&expires=1798736525/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF1JI8oJfhfsr3J4OxzBxnS/52.m3u8",
         "headers": {
           "Referer": "https://nflwebcast.com",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -7089,12 +7886,12 @@
     ]
   },
   {
-    "id": "doms_ev_super_rizin_6_shaydullaev_ak_a47e8f2e09",
+    "id": "doms_ev_avalanche_utah_38e9797084",
     "category": "Other Sports",
-    "event_name": "Other",
+    "event_name": "NHL",
     "league_priority": 25,
-    "team1": "Super RIZIN 6: Shaydullaev",
-    "team2": "Akimoto",
+    "team1": "Avalanche",
+    "team2": "Utah",
     "logo1": null,
     "logo2": null,
     "date": null,
@@ -7106,42 +7903,12 @@
     "official_tv": [],
     "stream_ads": [
       {
-        "title": "Live Stream (iSTRMEAST)",
-        "quality": "Live",
-        "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63747/load-playlist",
-        "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63747?ad=111",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_cartagin_s_deportivo_sapriss_016ac93af3",
-    "category": "Football",
-    "event_name": "Primera División",
-    "league_priority": 15,
-    "team1": "Cartaginés",
-    "team2": "Deportivo Saprissa",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "FUTV",
+        "title": "Live Stream (WEBCAST)",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://3.ftlly.com:443/futv/mono.m3u8?token=7aa6ce34f1fd016a71dc8c6fa4722be527a30371-21-1798692305-1798674305",
+        "url": "https://webcast-origin.b-cdn.net/bcdn_token=McIZYMyeYdiZE2ipydHUFBxgimVBosKvzUrI-cYo-Ss&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHSAWH4MBDGBLVmwIkvx00u%2F&expires=1798736528/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHSAWH4MBDGBLVmwIkvx00u/89.m3u8",
         "headers": {
-          "Referer": "https://tvf90.com/1.php?stream=futv",
+          "Referer": "https://slapstreams.com",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         "_source": "doms9"
@@ -7149,12 +7916,12 @@
     ]
   },
   {
-    "id": "doms_ev_san_jose_sea_lions_boston_fl_299b1794c3",
+    "id": "doms_ev_blues_knights_14473538fc",
     "category": "Other Sports",
-    "event_name": "Professional Women's Hockey League",
+    "event_name": "NHL",
     "league_priority": 25,
-    "team1": "San Jose Sea Lions",
-    "team2": "Boston Fleet",
+    "team1": "Blues",
+    "team2": "Knights",
     "logo1": null,
     "logo2": null,
     "date": null,
@@ -7166,12 +7933,326 @@
     "official_tv": [],
     "stream_ads": [
       {
-        "title": "Live Stream (iSTRMEAST)",
+        "title": "Live Stream (WEBCAST)",
         "quality": "Live",
-        "type": "hls",
-        "url": "https://chatgpt.hereisman.net/playlist/63744/load-playlist",
+        "type": "m3u8",
+        "url": "https://webcast-origin.b-cdn.net/bcdn_token=YMdj6CTqnlGsQX9fLtFRFF7zrbzQN9MlnglBe0ntOw0&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG7Os5fYgy6wAOP9tpsG03Q%2F&expires=1798736527/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG7Os5fYgy6wAOP9tpsG03Q/96.m3u8",
         "headers": {
-          "Referer": "https://gooz.aapmains.net/new-stream-embed/63744?ad=111",
+          "Referer": "https://slapstreams.com",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_canadiens_lightning_4ac214dc7a",
+    "category": "Other Sports",
+    "event_name": "NHL",
+    "league_priority": 25,
+    "team1": "Canadiens",
+    "team2": "Lightning",
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": 1798743600000,
+    "timezone": "UTC",
+    "description": "12/31 - 2:00 PM EST",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (WEBCAST)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://webcast-origin.b-cdn.net/bcdn_token=BBLwokq9A_mOibDUBkpl1v-ZavQi-RUEbqxbZdEvrQY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg%2F&expires=1798736527/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg/171.m3u8",
+        "headers": {
+          "Referer": "https://slapstreams.com",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_capitals_jackets_3d1d974669",
+    "category": "Other Sports",
+    "event_name": "NHL",
+    "league_priority": 25,
+    "team1": "Capitals",
+    "team2": "Jackets",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (WEBCAST)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://webcast-origin.b-cdn.net/bcdn_token=QEJ2jTctGxgyeOZgGxSIDmPzsrde6ft2dXla_sEn0ak&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32%2F&expires=1798736527/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32/93.m3u8",
+        "headers": {
+          "Referer": "https://slapstreams.com",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_hurricanes_wings_30e94991a7",
+    "category": "Other Sports",
+    "event_name": "NHL",
+    "league_priority": 25,
+    "team1": "Hurricanes",
+    "team2": "Wings",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (WEBCAST)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://webcast-origin.b-cdn.net/bcdn_token=9_0-8CCiTUYbjh9x8V3-ERBe8-mea-KVGiBqMyJsapE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b%2F&expires=1798736526/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHG3WwZYebQe3wHJKyxkK1b/178.m3u8",
+        "headers": {
+          "Referer": "https://slapstreams.com",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_jets_flames_4d2a37b42e",
+    "category": "Other Sports",
+    "event_name": "NHL",
+    "league_priority": 25,
+    "team1": "Jets",
+    "team2": "Flames",
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": 1798765200000,
+    "timezone": "UTC",
+    "description": "12/31 - 8:00 PM EST",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (WEBCAST)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://webcast-origin.b-cdn.net/bcdn_token=ewbiIMTDoiFws7tpP5OY8AtXvpZFGinoK3IYqG2FMw8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW%2F&expires=1798736528/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW/91.m3u8",
+        "headers": {
+          "Referer": "https://slapstreams.com",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_penguins_senators_f39b4b64a5",
+    "category": "Other Sports",
+    "event_name": "NHL",
+    "league_priority": 25,
+    "team1": "Penguins",
+    "team2": "Senators",
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": 1798743600000,
+    "timezone": "UTC",
+    "description": "12/31 - 2:00 PM EST",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (WEBCAST)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://webcast-origin.b-cdn.net/bcdn_token=w6uo3NEA3DtKhqt1PHEefXX4FVZFLWsMul7TKjgNz48&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s%2F&expires=1798736526/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s/102.m3u8",
+        "headers": {
+          "Referer": "https://slapstreams.com",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_rangers_stars_094abcff0c",
+    "category": "Other Sports",
+    "event_name": "NHL",
+    "league_priority": 25,
+    "team1": "Rangers",
+    "team2": "Stars",
+    "logo1": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": 1798768800000,
+    "timezone": "UTC",
+    "description": "12/31 - 9:00 PM EST",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (WEBCAST)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://webcast-origin.b-cdn.net/bcdn_token=YoKec62W3Pn22wHTbx4oyO4ex7_7cZ8EUY59YHNO72c&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe%2F&expires=1798736528/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe/104.m3u8",
+        "headers": {
+          "Referer": "https://slapstreams.com",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_al_ittihad_al_taawon_a0f4b551fa",
+    "category": "Other Sports",
+    "event_name": "Pro League",
+    "league_priority": 25,
+    "team1": "Al Ittihad",
+    "team2": "Al Taawon",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sportv BR",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://14.ftlly.com:443/sportv/mono.m3u8?token=85b430eeb7ea1d1241dd5ca994bf22ef31a65665-ff-1798758905-1798740905",
+        "headers": {
+          "Referer": "https://tvf90.com/1.php?stream=sportv",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Sportv BR HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://13.ftlly.com:443/sportv/mono.m3u8?token=d86eb8e8be4c4c9e0c54eecbc631953a09b38c64-62-1798758905-1798740905",
+        "headers": {
+          "Referer": "https://tvf90.com/hd.php?stream=sportv",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Español 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://ym9yzq.fubo18.com/foxdeportes/mono.m3u8?token=316570a139c567c88c1960ff871b2768290f72f2-2a-1798753507-1798735507",
+        "headers": {
+          "Referer": "https://la18tv.su/vivo/canales.php?stream=foxdeportes",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Español 2",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://yxdlc29tzq.fubo18.com/foxsoccerplus/mono.m3u8?token=b934e3ed88c2abb38b0cacb54f8fc71f474691c3-f1-1798753508-1798735508",
+        "headers": {
+          "Referer": "https://la18tv.su/vivo/canales.php?stream=foxsoccerplus",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      },
+      {
+        "title": "Portugués 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://yxdlc29tzq.fubo18.com/sportv/mono.m3u8?token=b1f8a63fb9d1003a3b2b6850bc6fa9582d5c255f-24-1798753509-1798735509",
+        "headers": {
+          "Referer": "https://la18tv.su/vivo/canales.php?stream=sportv",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_al_ittihad_al_taawon_96593c19ae",
+    "category": "Football",
+    "event_name": "Saudi Premier League",
+    "league_priority": 15,
+    "team1": "Al Ittihad",
+    "team2": "Al Taawon",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.59/hls/J888A.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_jkt_tanzania_mashujaa_465c15873e",
+    "category": "Football",
+    "event_name": "Tanzania Ligi Kuu Bara",
+    "league_priority": 15,
+    "team1": "JKT Tanzania",
+    "team2": "Mashujaa",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.59/hls/J888AA.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         "_source": "doms9"
@@ -7199,7 +8280,7 @@
         "title": "TyC Sports",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://khala.futvivosk.com/global/tycsports/mono.m3u8?token=88efa73432e47a17ba2c52f790e204186f87af42-4c-1798727418-1798673418",
+        "url": "https://khala.futvivosk.com/global/tycsports/mono.m3u8?token=07d080da79cab74f0936b5b653934e40f2e58f80-c2-1798774221-1798720221",
         "headers": {
           "Referer": "https://streamxhd1.com/live1.php?stream=tycsports",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -7209,12 +8290,12 @@
     ]
   },
   {
-    "id": "doms_ev_penn_state_nittany_lions_ken_a7058322e0",
-    "category": "Football",
-    "event_name": "american-football",
-    "league_priority": 15,
-    "team1": "Penn State Nittany Lions",
-    "team2": "Kentucky Wildcats",
+    "id": "doms_ev_latvia_switzerland_66b37e798c",
+    "category": "Other Sports",
+    "event_name": "hockey",
+    "league_priority": 25,
+    "team1": "Latvia",
+    "team2": "Switzerland",
     "logo1": null,
     "logo2": null,
     "date": null,
@@ -7229,127 +8310,18 @@
         "title": "Feed 1",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://sportsbite.org/selfhost/cdn/s-9cca4604f5eb4a195bee.m3u8?cdn=1",
+        "url": "https://sportsbite.org/selfhost/cdn/s-799e54ea2e015d798397.m3u8?cdn=1",
         "headers": {
           "Referer": "https://sportsbite.org",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
         },
         "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_aew_wednesday_night_dynamite_9840651ebc",
-    "category": "Other Sports",
-    "event_name": "fighting",
-    "league_priority": 25,
-    "team1": "AEW Wednesday Night Dynamite 1",
-    "team2": "",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
+      },
       {
-        "title": "Live Stream (SPRTSBITE)",
+        "title": "Feed 2",
         "quality": "Live",
         "type": "m3u8",
-        "url": "https://sportsbite.org/selfhost/cdn/s-abe8af9cf684f8bf026c.m3u8?cdn=1",
-        "headers": {
-          "Referer": "https://sportsbite.org",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_end_underdog_festival_super__9e52e04ddc",
-    "category": "Other Sports",
-    "event_name": "fighting",
-    "league_priority": 25,
-    "team1": "End Underdog Festival @ SUPER RIZIN.6: Nagoya’s Year 1",
-    "team2": "",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (SPRTSBITE)",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://sportsbite.org/selfhost/cdn/s-4d27aa38f2ed266f2eef.m3u8?cdn=1",
-        "headers": {
-          "Referer": "https://sportsbite.org",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_end_underdog_festival_super__1ecd0aa50f",
-    "category": "Other Sports",
-    "event_name": "fighting",
-    "league_priority": 25,
-    "team1": "End Underdog Festival @ SUPER RIZIN.6: Nagoya’s Year 2",
-    "team2": "",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (SPRTSBITE)",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://sportsbite.org/selfhost/cdn/s-0500577e6bfd0be8fa9b.m3u8?cdn=1",
-        "headers": {
-          "Referer": "https://sportsbite.org",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      }
-    ]
-  },
-  {
-    "id": "doms_ev_end_underdog_festival_super__d4a44b37fb",
-    "category": "Other Sports",
-    "event_name": "fighting",
-    "league_priority": 25,
-    "team1": "End Underdog Festival @ SUPER RIZIN.6: Nagoya’s Year 3",
-    "team2": "",
-    "logo1": null,
-    "logo2": null,
-    "date": null,
-    "time": null,
-    "start_timestamp_ms": null,
-    "timezone": "UTC",
-    "description": "",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (SPRTSBITE)",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://sportsbite.org/selfhost/cdn/s-b2e0fa8d57928e42780e.m3u8?cdn=1",
+        "url": "https://sportsbite.org/selfhost/cdn/s-9e64360721ffbcff0f69.m3u8?cdn=1",
         "headers": {
           "Referer": "https://sportsbite.org",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
