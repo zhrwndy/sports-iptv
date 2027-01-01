@@ -12,8 +12,8 @@
     "time": "06:30 PM",
     "start_timestamp_ms": 1798806600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "The Den",
-    "meta_keywords": "UPCOMING",
+    "description": "2 : 0 | HT",
+    "meta_keywords": "LIVE",
     "official_tv": [
       "Paramount+"
     ],
@@ -47,6 +47,55 @@
         "quality": "BDIX · Live",
         "type": "ts",
         "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
+      }
+    ]
+  },
+  {
+    "id": "foot_401900845_20270101",
+    "category": "Football",
+    "event_name": "Saudi Pro League",
+    "league_priority": 21,
+    "team1": "Abha",
+    "team2": "Al Fateh",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
+    "date": "2027-01-01",
+    "time": "06:50 PM",
+    "start_timestamp_ms": 1798807800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "2 : 0 | 31'",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Fox Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://www.livedoomovies.com/02_foxsport_720p/chunklist.m3u8"
+      },
+      {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
       }
     ]
   },
@@ -927,164 +976,6 @@
         "quality": "BDIX · Live",
         "type": "ts",
         "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
-      }
-    ]
-  },
-  {
-    "id": "crick_1545516_20270101",
-    "category": "Cricket",
-    "event_name": "Big Bash League",
-    "league_priority": 14,
-    "team1": "Melbourne Renegades",
-    "team2": "Sydney Sixers",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509671.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509673.png",
-    "date": "2027-01-01",
-    "time": "11:00 AM",
-    "start_timestamp_ms": 1798779600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Melbourne Cricket Ground",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Fox Cricket HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://gma2.blab.email/fs2.m3u8"
-      },
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 Telugu (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1545517_20270101",
-    "category": "Cricket",
-    "event_name": "Big Bash League",
-    "league_priority": 14,
-    "team1": "Brisbane Heat",
-    "team2": "Hobart Hurricanes",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509668.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509669.png",
-    "date": "2027-01-01",
-    "time": "02:15 PM",
-    "start_timestamp_ms": 1798791300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Live Stream (FAWA)",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://193.47.62.50/hls/SSSSAA.m3u8",
-        "headers": {
-          "Referer": "http://www.fawanews.sc/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-        },
-        "_source": "doms9"
-      },
-      {
-        "title": "Fox Cricket HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://gma2.blab.email/fs2.m3u8"
-      },
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 Telugu (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401900845_20270101",
-    "category": "Football",
-    "event_name": "Saudi Pro League",
-    "league_priority": 21,
-    "team1": "Abha",
-    "team2": "Al Fateh",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
-    "date": "2027-01-01",
-    "time": "06:50 PM",
-    "start_timestamp_ms": 1798807800000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Prince Sultan bin Abdulaziz Spor",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
-      },
-      {
-        "title": "Fox Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://www.livedoomovies.com/02_foxsport_720p/chunklist.m3u8"
-      },
-      {
-        "title": "Fox Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
       }
     ]
   },
@@ -7020,6 +6911,36 @@
         "quality": "Live",
         "type": "m3u8",
         "url": "http://193.47.62.41/hls/S777a.m3u8",
+        "headers": {
+          "Referer": "http://www.fawanews.sc/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+        },
+        "_source": "doms9"
+      }
+    ]
+  },
+  {
+    "id": "doms_ev_brisbane_heat_hobart_hurrica_942aa383ee",
+    "category": "Cricket",
+    "event_name": "Cricket BBL",
+    "league_priority": 25,
+    "team1": "Brisbane Heat",
+    "team2": "Hobart Hurricanes",
+    "logo1": null,
+    "logo2": null,
+    "date": null,
+    "time": null,
+    "start_timestamp_ms": null,
+    "timezone": "UTC",
+    "description": "",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Live Stream (FAWA)",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://193.47.62.50/hls/SSSSAA.m3u8",
         "headers": {
           "Referer": "http://www.fawanews.sc/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
